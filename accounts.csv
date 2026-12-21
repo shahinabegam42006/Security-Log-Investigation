@@ -1,0 +1,1526 @@
+account_id,role,department_or_programme,year,mfa_enabled,status,created
+stu-1001,student,BSc Biotechnology,year 2,no,active,2025-07-17
+stu-1002,student,BA English,year 2,no,active,2025-07-24
+stu-1003,student,BCom,year 1,no,active,2026-07-14
+stu-1004,student,BBA,year 1,no,active,2026-07-05
+stu-1005,student,BA English,year 1,no,active,2026-07-07
+stu-1006,student,BA English,year 2,no,active,2025-07-28
+stu-1007,student,BCom,year 2,no,active,2025-07-19
+stu-1008,student,BSc Biotechnology,year 3,no,active,2024-07-10
+stu-1009,student,BA English,year 1,no,active,2026-07-02
+stu-1010,student,BA English,year 1,no,active,2026-07-19
+stu-1011,student,BA English,year 2,no,active,2025-07-11
+stu-1012,student,BA English,year 2,no,active,2025-07-12
+stu-1013,student,BSc Biotechnology,year 1,no,active,2026-07-19
+stu-1014,student,BA English,year 1,no,active,2026-07-08
+stu-1015,student,BBA,year 2,no,active,2025-07-02
+stu-1016,student,BBA,year 3,no,active,2024-07-12
+stu-1017,student,BSc Biotechnology,year 1,no,active,2026-07-28
+stu-1018,student,BSc Biotechnology,year 3,no,active,2024-07-11
+stu-1019,student,BBA,year 2,no,active,2025-07-16
+stu-1020,student,BA English,year 2,no,active,2025-07-13
+stu-1021,student,BA English,year 3,no,active,2024-07-01
+stu-1022,student,BSc Biotechnology,year 3,no,active,2024-07-24
+stu-1023,student,BSc Computer Science,year 2,no,active,2025-07-17
+stu-1024,student,BSc Computer Science,year 2,no,active,2025-07-07
+stu-1025,student,BCom,year 3,no,active,2024-07-25
+stu-1026,student,BCom,year 1,no,active,2026-07-28
+stu-1027,student,BA English,year 2,no,active,2025-07-24
+stu-1028,student,BBA,year 2,no,active,2025-07-05
+stu-1029,student,BSc Computer Science,year 1,no,active,2026-07-25
+stu-1030,student,BA English,year 2,no,active,2025-07-01
+stu-1031,student,BSc Computer Science,year 2,no,active,2025-07-06
+stu-1032,student,BSc Computer Science,year 3,no,active,2024-07-03
+stu-1033,student,BA English,year 1,no,active,2026-07-13
+stu-1034,student,BSc Biotechnology,year 1,no,active,2026-07-10
+stu-1035,student,BA English,year 1,no,active,2026-07-18
+stu-1036,student,BCom,year 1,no,active,2026-07-04
+stu-1037,student,BA English,year 1,no,active,2026-07-01
+stu-1038,student,BCom,year 1,no,active,2026-07-18
+stu-1039,student,BBA,year 1,no,active,2026-07-18
+stu-1040,student,BA English,year 2,no,active,2025-07-18
+stu-1041,student,BBA,year 3,no,active,2024-07-18
+stu-1042,student,BA English,year 3,no,active,2024-07-11
+stu-1043,student,BBA,year 3,no,active,2024-07-02
+stu-1044,student,BSc Biotechnology,year 1,no,active,2026-07-04
+stu-1045,student,BA English,year 1,no,active,2026-07-13
+stu-1046,student,BCom,year 2,no,active,2025-07-22
+stu-1047,student,BCom,year 2,no,active,2025-07-25
+stu-1048,student,BSc Biotechnology,year 1,no,active,2026-07-25
+stu-1049,student,BA English,year 3,no,active,2024-07-16
+stu-1050,student,BBA,year 3,no,active,2024-07-10
+stu-1051,student,BSc Biotechnology,year 3,no,active,2024-07-12
+stu-1052,student,BBA,year 2,no,active,2025-07-02
+stu-1053,student,BBA,year 3,no,active,2024-07-14
+stu-1054,student,BBA,year 2,no,active,2025-07-06
+stu-1055,student,BA English,year 1,no,active,2026-07-23
+stu-1056,student,BSc Biotechnology,year 1,no,active,2026-07-12
+stu-1057,student,BCom,year 3,no,active,2024-07-21
+stu-1058,student,BSc Computer Science,year 1,no,active,2026-07-17
+stu-1059,student,BCom,year 2,no,active,2025-07-08
+stu-1060,student,BA English,year 3,no,active,2024-07-06
+stu-1061,student,BBA,year 3,no,active,2024-07-01
+stu-1062,student,BBA,year 3,no,active,2024-07-24
+stu-1063,student,BCom,year 1,no,active,2026-07-14
+stu-1064,student,BBA,year 3,no,active,2024-07-04
+stu-1065,student,BSc Biotechnology,year 1,no,active,2026-07-25
+stu-1066,student,BBA,year 2,no,active,2025-07-04
+stu-1067,student,BSc Biotechnology,year 2,no,active,2025-07-04
+stu-1068,student,BCom,year 3,no,active,2024-07-01
+stu-1069,student,BA English,year 1,no,active,2026-07-28
+stu-1070,student,BBA,year 2,no,active,2025-07-05
+stu-1071,student,BCom,year 2,no,active,2025-07-19
+stu-1072,student,BA English,year 3,no,active,2024-07-21
+stu-1073,student,BBA,year 3,no,active,2024-07-22
+stu-1074,student,BSc Biotechnology,year 2,no,active,2025-07-17
+stu-1075,student,BCom,year 3,no,active,2024-07-17
+stu-1076,student,BCom,year 1,no,active,2026-07-03
+stu-1077,student,BCom,year 1,no,active,2026-07-25
+stu-1078,student,BSc Computer Science,year 3,no,active,2024-07-16
+stu-1079,student,BBA,year 1,no,active,2026-07-02
+stu-1080,student,BCom,year 3,no,active,2024-07-21
+stu-1081,student,BBA,year 3,no,active,2024-07-11
+stu-1082,student,BBA,year 2,no,active,2025-07-23
+stu-1083,student,BBA,year 1,no,active,2026-07-20
+stu-1084,student,BSc Computer Science,year 2,no,active,2025-07-10
+stu-1085,student,BSc Biotechnology,year 1,no,active,2026-07-07
+stu-1086,student,BBA,year 1,no,active,2026-07-18
+stu-1087,student,BSc Biotechnology,year 3,no,active,2024-07-23
+stu-1088,student,BBA,year 3,no,active,2024-07-11
+stu-1089,student,BSc Biotechnology,year 3,no,active,2024-07-21
+stu-1090,student,BSc Computer Science,year 2,no,active,2025-07-14
+stu-1091,student,BBA,year 2,no,active,2025-07-09
+stu-1092,student,BCom,year 1,no,active,2026-07-04
+stu-1093,student,BCom,year 2,no,active,2025-07-18
+stu-1094,student,BSc Computer Science,year 3,no,active,2024-07-24
+stu-1095,student,BBA,year 1,no,active,2026-07-11
+stu-1096,student,BBA,year 3,no,active,2024-07-13
+stu-1097,student,BSc Computer Science,year 1,no,active,2026-07-26
+stu-1098,student,BSc Biotechnology,year 2,no,active,2025-07-26
+stu-1099,student,BSc Biotechnology,year 1,no,active,2026-07-09
+stu-1100,student,BCom,year 1,no,active,2026-07-10
+stu-1101,student,BCom,year 3,no,active,2024-07-19
+stu-1102,student,BSc Computer Science,year 1,no,active,2026-07-17
+stu-1103,student,BBA,year 3,no,active,2024-07-16
+stu-1104,student,BCom,year 2,no,active,2025-07-23
+stu-1105,student,BBA,year 3,no,active,2024-07-03
+stu-1106,student,BA English,year 3,no,active,2024-07-23
+stu-1107,student,BA English,year 1,no,active,2026-07-04
+stu-1108,student,BBA,year 2,no,active,2025-07-16
+stu-1109,student,BA English,year 1,no,active,2026-07-22
+stu-1110,student,BBA,year 2,no,active,2025-07-15
+stu-1111,student,BA English,year 3,no,active,2024-07-11
+stu-1112,student,BSc Biotechnology,year 3,no,active,2024-07-02
+stu-1113,student,BA English,year 3,no,active,2024-07-12
+stu-1114,student,BBA,year 3,no,active,2024-07-25
+stu-1115,student,BA English,year 3,no,active,2024-07-09
+stu-1116,student,BA English,year 2,no,active,2025-07-11
+stu-1117,student,BCom,year 2,no,active,2025-07-25
+stu-1118,student,BSc Computer Science,year 2,no,active,2025-07-08
+stu-1119,student,BSc Computer Science,year 2,no,active,2025-07-06
+stu-1120,student,BBA,year 3,no,active,2024-07-28
+stu-1121,student,BBA,year 2,no,active,2025-07-11
+stu-1122,student,BA English,year 3,no,active,2024-07-21
+stu-1123,student,BBA,year 3,no,active,2024-07-13
+stu-1124,student,BA English,year 1,no,active,2026-07-14
+stu-1125,student,BCom,year 3,no,active,2024-07-19
+stu-1126,student,BBA,year 2,no,active,2025-07-09
+stu-1127,student,BA English,year 3,no,active,2024-07-27
+stu-1128,student,BCom,year 3,no,active,2024-07-26
+stu-1129,student,BCom,year 2,no,active,2025-07-23
+stu-1130,student,BBA,year 3,no,active,2024-07-21
+stu-1131,student,BA English,year 2,no,active,2025-07-22
+stu-1132,student,BSc Computer Science,year 1,no,active,2026-07-08
+stu-1133,student,BCom,year 3,no,active,2024-07-05
+stu-1134,student,BSc Biotechnology,year 1,no,active,2026-07-03
+stu-1135,student,BBA,year 2,no,active,2025-07-10
+stu-1136,student,BCom,year 2,no,active,2025-07-11
+stu-1137,student,BBA,year 2,no,active,2025-07-11
+stu-1138,student,BBA,year 2,no,active,2025-07-06
+stu-1139,student,BSc Biotechnology,year 1,no,active,2026-07-08
+stu-1140,student,BCom,year 2,no,active,2025-07-25
+stu-1141,student,BSc Biotechnology,year 1,no,active,2026-07-08
+stu-1142,student,BBA,year 3,no,active,2024-07-04
+stu-1143,student,BSc Biotechnology,year 1,no,active,2026-07-04
+stu-1144,student,BA English,year 1,no,active,2026-07-07
+stu-1145,student,BA English,year 2,no,active,2025-07-27
+stu-1146,student,BSc Computer Science,year 1,no,active,2026-07-23
+stu-1147,student,BCom,year 1,no,active,2026-07-22
+stu-1148,student,BSc Computer Science,year 3,no,active,2024-07-24
+stu-1149,student,BSc Computer Science,year 2,no,active,2025-07-19
+stu-1150,student,BCom,year 2,no,active,2025-07-27
+stu-1151,student,BCom,year 2,no,active,2025-07-23
+stu-1152,student,BSc Biotechnology,year 1,no,active,2026-07-22
+stu-1153,student,BCom,year 2,no,active,2025-07-02
+stu-1154,student,BCom,year 3,no,active,2024-07-01
+stu-1155,student,BSc Biotechnology,year 1,no,active,2026-07-08
+stu-1156,student,BSc Biotechnology,year 1,no,active,2026-07-21
+stu-1157,student,BCom,year 3,no,active,2024-07-11
+stu-1158,student,BSc Computer Science,year 2,no,active,2025-07-19
+stu-1159,student,BCom,year 3,no,active,2024-07-07
+stu-1160,student,BSc Computer Science,year 3,no,active,2024-07-01
+stu-1161,student,BSc Biotechnology,year 3,no,active,2024-07-04
+stu-1162,student,BBA,year 1,no,active,2026-07-17
+stu-1163,student,BSc Computer Science,year 1,no,active,2026-07-16
+stu-1164,student,BSc Computer Science,year 2,no,active,2025-07-06
+stu-1165,student,BSc Biotechnology,year 3,no,active,2024-07-07
+stu-1166,student,BA English,year 1,no,active,2026-07-18
+stu-1167,student,BBA,year 2,no,active,2025-07-08
+stu-1168,student,BCom,year 1,no,active,2026-07-10
+stu-1169,student,BSc Biotechnology,year 3,no,active,2024-07-16
+stu-1170,student,BCom,year 3,no,active,2024-07-11
+stu-1171,student,BSc Biotechnology,year 1,no,active,2026-07-06
+stu-1172,student,BBA,year 2,no,active,2025-07-05
+stu-1173,student,BBA,year 2,no,active,2025-07-06
+stu-1174,student,BCom,year 3,no,active,2024-07-07
+stu-1175,student,BBA,year 2,no,active,2025-07-02
+stu-1176,student,BCom,year 3,no,active,2024-07-22
+stu-1177,student,BA English,year 1,no,active,2026-07-05
+stu-1178,student,BA English,year 2,no,active,2025-07-26
+stu-1179,student,BA English,year 3,no,active,2024-07-20
+stu-1180,student,BBA,year 1,no,active,2026-07-28
+stu-1181,student,BA English,year 3,no,active,2024-07-25
+stu-1182,student,BSc Computer Science,year 3,no,active,2024-07-08
+stu-1183,student,BA English,year 1,no,active,2026-07-23
+stu-1184,student,BBA,year 1,no,active,2026-07-26
+stu-1185,student,BSc Biotechnology,year 1,no,active,2026-07-28
+stu-1186,student,BCom,year 3,no,active,2024-07-06
+stu-1187,student,BSc Computer Science,year 1,no,active,2026-07-26
+stu-1188,student,BCom,year 2,no,active,2025-07-01
+stu-1189,student,BSc Biotechnology,year 1,no,active,2026-07-17
+stu-1190,student,BSc Biotechnology,year 2,no,active,2025-07-26
+stu-1191,student,BCom,year 2,no,active,2025-07-12
+stu-1192,student,BBA,year 3,no,active,2024-07-01
+stu-1193,student,BA English,year 1,no,active,2026-07-16
+stu-1194,student,BCom,year 2,no,active,2025-07-02
+stu-1195,student,BSc Computer Science,year 2,no,active,2025-07-13
+stu-1196,student,BSc Biotechnology,year 3,no,active,2024-07-19
+stu-1197,student,BA English,year 1,no,active,2026-07-15
+stu-1198,student,BCom,year 2,no,active,2025-07-09
+stu-1199,student,BBA,year 3,no,active,2024-07-15
+stu-1200,student,BSc Computer Science,year 2,no,active,2025-07-16
+stu-1201,student,BSc Computer Science,year 2,no,active,2025-07-10
+stu-1202,student,BA English,year 2,no,active,2025-07-05
+stu-1203,student,BCom,year 2,no,active,2025-07-24
+stu-1204,student,BSc Computer Science,year 2,no,active,2025-07-06
+stu-1205,student,BA English,year 1,no,active,2026-07-08
+stu-1206,student,BA English,year 3,no,active,2024-07-13
+stu-1207,student,BA English,year 3,no,active,2024-07-05
+stu-1208,student,BCom,year 3,no,active,2024-07-04
+stu-1209,student,BSc Biotechnology,year 2,no,active,2025-07-12
+stu-1210,student,BA English,year 2,no,active,2025-07-08
+stu-1211,student,BSc Computer Science,year 1,no,active,2026-07-26
+stu-1212,student,BA English,year 3,no,active,2024-07-28
+stu-1213,student,BCom,year 1,no,active,2026-07-10
+stu-1214,student,BBA,year 1,no,active,2026-07-14
+stu-1215,student,BSc Biotechnology,year 3,no,active,2024-07-19
+stu-1216,student,BA English,year 3,no,active,2024-07-15
+stu-1217,student,BSc Biotechnology,year 1,no,active,2026-07-07
+stu-1218,student,BSc Computer Science,year 2,no,active,2025-07-05
+stu-1219,student,BSc Computer Science,year 2,no,active,2025-07-20
+stu-1220,student,BA English,year 1,no,active,2026-07-08
+stu-1221,student,BBA,year 2,no,active,2025-07-23
+stu-1222,student,BSc Computer Science,year 2,no,active,2025-07-10
+stu-1223,student,BA English,year 2,no,active,2025-07-07
+stu-1224,student,BA English,year 2,no,active,2025-07-02
+stu-1225,student,BSc Biotechnology,year 2,no,active,2025-07-22
+stu-1226,student,BA English,year 1,no,active,2026-07-28
+stu-1227,student,BBA,year 2,no,active,2025-07-23
+stu-1228,student,BSc Computer Science,year 3,no,active,2024-07-17
+stu-1229,student,BBA,year 1,no,active,2026-07-03
+stu-1230,student,BA English,year 1,no,active,2026-07-24
+stu-1231,student,BCom,year 1,no,active,2026-07-11
+stu-1232,student,BSc Computer Science,year 3,no,active,2024-07-21
+stu-1233,student,BCom,year 1,no,active,2026-07-12
+stu-1234,student,BSc Biotechnology,year 1,no,active,2026-07-16
+stu-1235,student,BA English,year 1,no,active,2026-07-28
+stu-1236,student,BSc Computer Science,year 1,no,active,2026-07-25
+stu-1237,student,BSc Biotechnology,year 3,no,active,2024-07-15
+stu-1238,student,BCom,year 1,no,active,2026-07-11
+stu-1239,student,BSc Biotechnology,year 3,no,active,2024-07-14
+stu-1240,student,BCom,year 2,no,active,2025-07-04
+stu-1241,student,BBA,year 3,no,active,2024-07-23
+stu-1242,student,BA English,year 1,no,active,2026-07-18
+stu-1243,student,BA English,year 2,no,active,2025-07-05
+stu-1244,student,BSc Biotechnology,year 1,no,active,2026-07-24
+stu-1245,student,BBA,year 2,no,active,2025-07-17
+stu-1246,student,BA English,year 3,no,active,2024-07-24
+stu-1247,student,BBA,year 3,no,active,2024-07-10
+stu-1248,student,BSc Biotechnology,year 3,no,active,2024-07-28
+stu-1249,student,BCom,year 1,no,active,2026-07-24
+stu-1250,student,BSc Biotechnology,year 3,no,active,2024-07-06
+stu-1251,student,BSc Computer Science,year 2,no,active,2025-07-26
+stu-1252,student,BBA,year 2,no,active,2025-07-24
+stu-1253,student,BSc Biotechnology,year 2,no,active,2025-07-12
+stu-1254,student,BBA,year 3,no,active,2024-07-09
+stu-1255,student,BSc Biotechnology,year 3,no,active,2024-07-09
+stu-1256,student,BSc Computer Science,year 3,no,active,2024-07-24
+stu-1257,student,BSc Biotechnology,year 3,no,active,2024-07-22
+stu-1258,student,BCom,year 2,no,active,2025-07-11
+stu-1259,student,BBA,year 3,no,active,2024-07-18
+stu-1260,student,BSc Computer Science,year 2,no,active,2025-07-18
+stu-1261,student,BBA,year 2,no,active,2025-07-16
+stu-1262,student,BSc Computer Science,year 2,no,active,2025-07-15
+stu-1263,student,BBA,year 3,no,active,2024-07-15
+stu-1264,student,BBA,year 1,no,active,2026-07-07
+stu-1265,student,BSc Biotechnology,year 2,no,active,2025-07-17
+stu-1266,student,BA English,year 1,no,active,2026-07-10
+stu-1267,student,BA English,year 3,no,active,2024-07-07
+stu-1268,student,BCom,year 1,no,active,2026-07-17
+stu-1269,student,BCom,year 1,no,active,2026-07-25
+stu-1270,student,BBA,year 1,no,active,2026-07-19
+stu-1271,student,BSc Computer Science,year 3,no,active,2024-07-20
+stu-1272,student,BBA,year 3,no,active,2024-07-16
+stu-1273,student,BSc Biotechnology,year 2,no,active,2025-07-22
+stu-1274,student,BBA,year 3,no,active,2024-07-02
+stu-1275,student,BSc Biotechnology,year 1,no,active,2026-07-01
+stu-1276,student,BSc Biotechnology,year 1,no,active,2026-07-17
+stu-1277,student,BA English,year 3,no,active,2024-07-15
+stu-1278,student,BCom,year 1,no,active,2026-07-04
+stu-1279,student,BA English,year 2,no,active,2025-07-10
+stu-1280,student,BSc Biotechnology,year 2,no,active,2025-07-24
+stu-1281,student,BBA,year 2,no,active,2025-07-22
+stu-1282,student,BSc Computer Science,year 3,no,active,2024-07-08
+stu-1283,student,BBA,year 1,no,active,2026-07-23
+stu-1284,student,BCom,year 1,no,active,2026-07-10
+stu-1285,student,BSc Biotechnology,year 1,no,active,2026-07-24
+stu-1286,student,BBA,year 3,no,active,2024-07-25
+stu-1287,student,BBA,year 2,no,active,2025-07-18
+stu-1288,student,BCom,year 1,no,active,2026-07-19
+stu-1289,student,BSc Computer Science,year 3,no,active,2024-07-12
+stu-1290,student,BA English,year 3,no,active,2024-07-02
+stu-1291,student,BA English,year 2,no,active,2025-07-20
+stu-1292,student,BSc Biotechnology,year 2,no,active,2025-07-16
+stu-1293,student,BSc Biotechnology,year 3,no,active,2024-07-08
+stu-1294,student,BSc Computer Science,year 1,no,active,2026-07-18
+stu-1295,student,BBA,year 3,no,active,2024-07-01
+stu-1296,student,BSc Biotechnology,year 2,no,active,2025-07-01
+stu-1297,student,BBA,year 3,no,active,2024-07-28
+stu-1298,student,BSc Computer Science,year 1,no,active,2026-07-16
+stu-1299,student,BSc Computer Science,year 1,no,active,2026-07-12
+stu-1300,student,BSc Biotechnology,year 1,no,active,2026-07-02
+stu-1301,student,BSc Biotechnology,year 3,no,active,2024-07-24
+stu-1302,student,BA English,year 1,no,active,2026-07-10
+stu-1303,student,BA English,year 1,no,active,2026-07-22
+stu-1304,student,BSc Computer Science,year 2,no,active,2025-07-01
+stu-1305,student,BSc Computer Science,year 2,no,active,2025-07-27
+stu-1306,student,BSc Computer Science,year 1,no,active,2026-07-28
+stu-1307,student,BSc Biotechnology,year 1,no,active,2026-07-16
+stu-1308,student,BSc Biotechnology,year 2,no,active,2025-07-14
+stu-1309,student,BSc Computer Science,year 2,no,active,2025-07-04
+stu-1310,student,BA English,year 2,no,active,2025-07-06
+stu-1311,student,BA English,year 2,no,active,2025-07-19
+stu-1312,student,BSc Computer Science,year 3,no,active,2024-07-17
+stu-1313,student,BCom,year 1,no,active,2026-07-04
+stu-1314,student,BA English,year 1,no,active,2026-07-04
+stu-1315,student,BBA,year 2,no,active,2025-07-26
+stu-1316,student,BBA,year 2,no,active,2025-07-02
+stu-1317,student,BCom,year 3,no,active,2024-07-24
+stu-1318,student,BSc Biotechnology,year 3,no,active,2024-07-15
+stu-1319,student,BBA,year 1,no,active,2026-07-23
+stu-1320,student,BCom,year 2,no,active,2025-07-01
+stu-1321,student,BCom,year 2,no,active,2025-07-20
+stu-1322,student,BA English,year 2,no,active,2025-07-03
+stu-1323,student,BA English,year 1,no,active,2026-07-14
+stu-1324,student,BCom,year 2,no,active,2025-07-04
+stu-1325,student,BA English,year 2,no,active,2025-07-28
+stu-1326,student,BSc Computer Science,year 1,no,active,2026-07-22
+stu-1327,student,BSc Biotechnology,year 1,no,active,2026-07-12
+stu-1328,student,BA English,year 2,no,active,2025-07-22
+stu-1329,student,BBA,year 3,no,active,2024-07-16
+stu-1330,student,BA English,year 2,no,active,2025-07-06
+stu-1331,student,BA English,year 3,no,active,2024-07-05
+stu-1332,student,BSc Computer Science,year 1,no,active,2026-07-10
+stu-1333,student,BCom,year 2,no,active,2025-07-04
+stu-1334,student,BSc Biotechnology,year 2,no,active,2025-07-18
+stu-1335,student,BSc Computer Science,year 3,no,active,2024-07-22
+stu-1336,student,BA English,year 2,no,active,2025-07-05
+stu-1337,student,BSc Biotechnology,year 2,no,active,2025-07-20
+stu-1338,student,BSc Biotechnology,year 1,no,active,2026-07-15
+stu-1339,student,BA English,year 1,no,active,2026-07-10
+stu-1340,student,BSc Computer Science,year 3,no,active,2024-07-13
+stu-1341,student,BCom,year 1,no,active,2026-07-07
+stu-1342,student,BSc Computer Science,year 3,no,active,2024-07-14
+stu-1343,student,BSc Computer Science,year 2,no,active,2025-07-18
+stu-1344,student,BSc Computer Science,year 1,no,active,2026-07-07
+stu-1345,student,BCom,year 3,no,active,2024-07-26
+stu-1346,student,BBA,year 3,no,active,2024-07-24
+stu-1347,student,BSc Computer Science,year 2,no,active,2025-07-13
+stu-1348,student,BSc Biotechnology,year 2,no,active,2025-07-09
+stu-1349,student,BSc Computer Science,year 3,no,active,2024-07-11
+stu-1350,student,BSc Computer Science,year 3,no,active,2024-07-17
+stu-1351,student,BA English,year 1,no,active,2026-07-27
+stu-1352,student,BSc Computer Science,year 2,no,active,2025-07-16
+stu-1353,student,BA English,year 1,no,active,2026-07-04
+stu-1354,student,BSc Biotechnology,year 3,no,active,2024-07-09
+stu-1355,student,BSc Computer Science,year 1,no,active,2026-07-09
+stu-1356,student,BCom,year 3,no,active,2024-07-15
+stu-1357,student,BSc Computer Science,year 1,no,active,2026-07-03
+stu-1358,student,BSc Computer Science,year 1,no,active,2026-07-17
+stu-1359,student,BA English,year 3,no,active,2024-07-14
+stu-1360,student,BSc Biotechnology,year 2,no,active,2025-07-05
+stu-1361,student,BA English,year 1,no,active,2026-07-22
+stu-1362,student,BSc Biotechnology,year 2,no,active,2025-07-15
+stu-1363,student,BSc Computer Science,year 2,no,active,2025-07-28
+stu-1364,student,BSc Computer Science,year 2,no,active,2025-07-17
+stu-1365,student,BA English,year 3,no,active,2024-07-27
+stu-1366,student,BCom,year 3,no,active,2024-07-11
+stu-1367,student,BSc Biotechnology,year 1,no,active,2026-07-22
+stu-1368,student,BCom,year 2,no,active,2025-07-02
+stu-1369,student,BSc Computer Science,year 3,no,active,2024-07-22
+stu-1370,student,BA English,year 1,no,active,2026-07-14
+stu-1371,student,BCom,year 1,no,active,2026-07-05
+stu-1372,student,BBA,year 3,no,active,2024-07-20
+stu-1373,student,BA English,year 3,no,active,2024-07-10
+stu-1374,student,BA English,year 1,no,active,2026-07-18
+stu-1375,student,BA English,year 2,no,active,2025-07-28
+stu-1376,student,BBA,year 1,no,active,2026-07-12
+stu-1377,student,BA English,year 1,no,active,2026-07-15
+stu-1378,student,BSc Biotechnology,year 2,no,active,2025-07-24
+stu-1379,student,BSc Biotechnology,year 1,no,active,2026-07-20
+stu-1380,student,BA English,year 3,no,active,2024-07-24
+stu-1381,student,BSc Biotechnology,year 2,no,active,2025-07-21
+stu-1382,student,BSc Computer Science,year 1,no,active,2026-07-13
+stu-1383,student,BSc Computer Science,year 1,no,active,2026-07-13
+stu-1384,student,BBA,year 1,no,active,2026-07-26
+stu-1385,student,BSc Computer Science,year 1,no,active,2026-07-24
+stu-1386,student,BA English,year 3,no,active,2024-07-10
+stu-1387,student,BA English,year 2,no,active,2025-07-22
+stu-1388,student,BSc Computer Science,year 1,no,active,2026-07-27
+stu-1389,student,BCom,year 1,no,active,2026-07-15
+stu-1390,student,BSc Computer Science,year 3,no,active,2024-07-02
+stu-1391,student,BCom,year 1,no,active,2026-07-05
+stu-1392,student,BSc Biotechnology,year 1,no,active,2026-07-10
+stu-1393,student,BCom,year 2,no,active,2025-07-15
+stu-1394,student,BSc Biotechnology,year 1,no,active,2026-07-24
+stu-1395,student,BSc Computer Science,year 1,no,active,2026-07-28
+stu-1396,student,BSc Biotechnology,year 2,no,active,2025-07-12
+stu-1397,student,BCom,year 2,no,active,2025-07-01
+stu-1398,student,BSc Biotechnology,year 3,no,active,2024-07-13
+stu-1399,student,BBA,year 3,no,active,2024-07-20
+stu-1400,student,BBA,year 2,no,active,2025-07-11
+stu-1401,student,BSc Biotechnology,year 1,no,active,2026-07-26
+stu-1402,student,BCom,year 1,no,active,2026-07-11
+stu-1403,student,BSc Computer Science,year 3,no,active,2024-07-22
+stu-1404,student,BA English,year 1,no,active,2026-07-23
+stu-1405,student,BSc Computer Science,year 2,no,active,2025-07-24
+stu-1406,student,BBA,year 1,no,active,2026-07-09
+stu-1407,student,BSc Computer Science,year 2,no,active,2025-07-10
+stu-1408,student,BSc Biotechnology,year 1,no,active,2026-07-18
+stu-1409,student,BA English,year 2,no,active,2025-07-03
+stu-1410,student,BCom,year 1,no,active,2026-07-19
+stu-1411,student,BSc Biotechnology,year 3,no,active,2024-07-21
+stu-1412,student,BSc Biotechnology,year 2,no,active,2025-07-08
+stu-1413,student,BBA,year 3,no,active,2024-07-17
+stu-1414,student,BBA,year 1,no,active,2026-07-20
+stu-1415,student,BBA,year 2,no,active,2025-07-20
+stu-1416,student,BBA,year 3,no,active,2024-07-16
+stu-1417,student,BA English,year 1,no,active,2026-07-08
+stu-1418,student,BBA,year 3,no,active,2024-07-23
+stu-1419,student,BSc Computer Science,year 1,no,active,2026-07-18
+stu-1420,student,BBA,year 2,no,active,2025-07-02
+stu-1421,student,BSc Computer Science,year 3,no,active,2024-07-19
+stu-1422,student,BBA,year 3,no,active,2024-07-05
+stu-1423,student,BCom,year 1,no,active,2026-07-01
+stu-1424,student,BSc Biotechnology,year 1,no,active,2026-07-10
+stu-1425,student,BSc Computer Science,year 1,no,active,2026-07-16
+stu-1426,student,BSc Biotechnology,year 2,no,active,2025-07-08
+stu-1427,student,BSc Computer Science,year 1,no,active,2026-07-13
+stu-1428,student,BSc Biotechnology,year 1,no,active,2026-07-03
+stu-1429,student,BSc Biotechnology,year 1,no,active,2026-07-06
+stu-1430,student,BSc Computer Science,year 2,no,active,2025-07-03
+stu-1431,student,BBA,year 1,no,active,2026-07-11
+stu-1432,student,BA English,year 1,no,active,2026-07-04
+stu-1433,student,BSc Biotechnology,year 1,no,active,2026-07-23
+stu-1434,student,BBA,year 1,no,active,2026-07-08
+stu-1435,student,BA English,year 2,no,active,2025-07-21
+stu-1436,student,BCom,year 1,no,active,2026-07-28
+stu-1437,student,BA English,year 1,no,active,2026-07-04
+stu-1438,student,BA English,year 3,no,active,2024-07-17
+stu-1439,student,BSc Biotechnology,year 2,no,active,2025-07-02
+stu-1440,student,BBA,year 3,no,active,2024-07-07
+stu-1441,student,BSc Biotechnology,year 2,no,active,2025-07-10
+stu-1442,student,BSc Computer Science,year 3,no,active,2024-07-25
+stu-1443,student,BBA,year 3,no,active,2024-07-08
+stu-1444,student,BSc Biotechnology,year 1,no,active,2026-07-09
+stu-1445,student,BBA,year 2,no,active,2025-07-03
+stu-1446,student,BA English,year 3,no,active,2024-07-25
+stu-1447,student,BA English,year 2,no,active,2025-07-05
+stu-1448,student,BBA,year 2,no,active,2025-07-08
+stu-1449,student,BBA,year 1,no,active,2026-07-24
+stu-1450,student,BSc Computer Science,year 2,no,active,2025-07-07
+stu-1451,student,BSc Computer Science,year 2,no,active,2025-07-11
+stu-1452,student,BCom,year 1,no,active,2026-07-03
+stu-1453,student,BBA,year 3,no,active,2024-07-05
+stu-1454,student,BSc Computer Science,year 1,no,active,2026-07-24
+stu-1455,student,BA English,year 2,no,active,2025-07-07
+stu-1456,student,BA English,year 1,no,active,2026-07-22
+stu-1457,student,BCom,year 2,no,active,2025-07-15
+stu-1458,student,BSc Biotechnology,year 3,no,active,2024-07-26
+stu-1459,student,BBA,year 3,no,active,2024-07-18
+stu-1460,student,BA English,year 3,no,active,2024-07-03
+stu-1461,student,BSc Biotechnology,year 2,no,active,2025-07-09
+stu-1462,student,BA English,year 2,no,active,2025-07-19
+stu-1463,student,BBA,year 3,no,active,2024-07-26
+stu-1464,student,BBA,year 2,no,active,2025-07-19
+stu-1465,student,BA English,year 3,no,active,2024-07-11
+stu-1466,student,BSc Computer Science,year 3,no,active,2024-07-21
+stu-1467,student,BCom,year 1,no,active,2026-07-27
+stu-1468,student,BBA,year 3,no,active,2024-07-01
+stu-1469,student,BSc Biotechnology,year 1,no,active,2026-07-18
+stu-1470,student,BCom,year 2,no,active,2025-07-08
+stu-1471,student,BSc Biotechnology,year 1,no,active,2026-07-06
+stu-1472,student,BBA,year 2,no,active,2025-07-16
+stu-1473,student,BCom,year 1,no,active,2026-07-18
+stu-1474,student,BBA,year 1,no,active,2026-07-23
+stu-1475,student,BSc Computer Science,year 1,no,active,2026-07-22
+stu-1476,student,BA English,year 1,no,active,2026-07-27
+stu-1477,student,BA English,year 1,no,active,2026-07-04
+stu-1478,student,BCom,year 3,no,active,2024-07-16
+stu-1479,student,BSc Biotechnology,year 1,no,active,2026-07-12
+stu-1480,student,BCom,year 2,no,active,2025-07-24
+stu-1481,student,BSc Biotechnology,year 2,no,active,2025-07-11
+stu-1482,student,BA English,year 2,no,active,2025-07-01
+stu-1483,student,BCom,year 3,no,active,2024-07-07
+stu-1484,student,BCom,year 2,no,active,2025-07-01
+stu-1485,student,BSc Computer Science,year 2,no,active,2025-07-12
+stu-1486,student,BA English,year 2,no,active,2025-07-03
+stu-1487,student,BA English,year 2,no,active,2025-07-04
+stu-1488,student,BSc Computer Science,year 2,no,active,2025-07-27
+stu-1489,student,BSc Computer Science,year 1,no,active,2026-07-02
+stu-1490,student,BBA,year 2,no,active,2025-07-16
+stu-1491,student,BSc Biotechnology,year 3,no,active,2024-07-02
+stu-1492,student,BSc Computer Science,year 2,no,active,2025-07-17
+stu-1493,student,BSc Computer Science,year 1,no,active,2026-07-06
+stu-1494,student,BSc Biotechnology,year 2,no,active,2025-07-07
+stu-1495,student,BSc Computer Science,year 3,no,active,2024-07-22
+stu-1496,student,BCom,year 1,no,active,2026-07-21
+stu-1497,student,BBA,year 1,no,active,2026-07-01
+stu-1498,student,BBA,year 3,no,active,2024-07-15
+stu-1499,student,BA English,year 3,no,active,2024-07-27
+stu-1500,student,BBA,year 1,no,active,2026-07-16
+stu-1501,student,BBA,year 2,no,active,2025-07-23
+stu-1502,student,BCom,year 3,no,active,2024-07-01
+stu-1503,student,BSc Computer Science,year 3,no,active,2024-07-16
+stu-1504,student,BCom,year 1,no,active,2026-07-12
+stu-1505,student,BBA,year 1,no,active,2026-07-17
+stu-1506,student,BCom,year 1,no,active,2026-07-06
+stu-1507,student,BBA,year 2,no,active,2025-07-21
+stu-1508,student,BA English,year 3,no,active,2024-07-28
+stu-1509,student,BSc Biotechnology,year 1,no,active,2026-07-13
+stu-1510,student,BSc Biotechnology,year 1,no,active,2026-07-08
+stu-1511,student,BSc Biotechnology,year 3,no,active,2024-07-08
+stu-1512,student,BSc Biotechnology,year 2,no,active,2025-07-12
+stu-1513,student,BCom,year 1,no,active,2026-07-11
+stu-1514,student,BCom,year 3,no,active,2024-07-16
+stu-1515,student,BBA,year 2,no,active,2025-07-04
+stu-1516,student,BCom,year 1,no,active,2026-07-20
+stu-1517,student,BSc Biotechnology,year 1,no,active,2026-07-04
+stu-1518,student,BBA,year 1,no,active,2026-07-21
+stu-1519,student,BBA,year 1,no,active,2026-07-12
+stu-1520,student,BCom,year 2,no,active,2025-07-28
+stu-1521,student,BSc Biotechnology,year 3,no,active,2024-07-27
+stu-1522,student,BCom,year 2,no,active,2025-07-06
+stu-1523,student,BA English,year 3,no,active,2024-07-26
+stu-1524,student,BSc Computer Science,year 1,no,active,2026-07-09
+stu-1525,student,BCom,year 3,no,active,2024-07-23
+stu-1526,student,BBA,year 2,no,active,2025-07-01
+stu-1527,student,BSc Computer Science,year 3,no,active,2024-07-27
+stu-1528,student,BSc Biotechnology,year 1,no,active,2026-07-14
+stu-1529,student,BCom,year 3,no,active,2024-07-09
+stu-1530,student,BA English,year 2,no,active,2025-07-02
+stu-1531,student,BBA,year 3,no,active,2024-07-26
+stu-1532,student,BSc Biotechnology,year 2,no,active,2025-07-02
+stu-1533,student,BBA,year 1,no,active,2026-07-22
+stu-1534,student,BSc Biotechnology,year 2,no,active,2025-07-09
+stu-1535,student,BA English,year 3,no,active,2024-07-22
+stu-1536,student,BSc Computer Science,year 3,no,active,2024-07-17
+stu-1537,student,BBA,year 1,no,active,2026-07-26
+stu-1538,student,BSc Computer Science,year 2,no,active,2025-07-08
+stu-1539,student,BA English,year 3,no,active,2024-07-09
+stu-1540,student,BSc Computer Science,year 3,no,active,2024-07-21
+stu-1541,student,BSc Computer Science,year 3,no,active,2024-07-12
+stu-1542,student,BBA,year 1,no,active,2026-07-04
+stu-1543,student,BSc Computer Science,year 1,no,active,2026-07-20
+stu-1544,student,BBA,year 2,no,active,2025-07-02
+stu-1545,student,BSc Biotechnology,year 3,no,active,2024-07-13
+stu-1546,student,BBA,year 3,no,active,2024-07-04
+stu-1547,student,BCom,year 2,no,active,2025-07-13
+stu-1548,student,BCom,year 3,no,active,2024-07-02
+stu-1549,student,BA English,year 1,no,active,2026-07-04
+stu-1550,student,BSc Computer Science,year 2,no,active,2025-07-03
+stu-1551,student,BBA,year 1,no,active,2026-07-19
+stu-1552,student,BSc Computer Science,year 3,no,active,2024-07-16
+stu-1553,student,BA English,year 2,no,active,2025-07-01
+stu-1554,student,BBA,year 3,no,active,2024-07-07
+stu-1555,student,BCom,year 1,no,active,2026-07-21
+stu-1556,student,BSc Biotechnology,year 2,no,active,2025-07-28
+stu-1557,student,BA English,year 2,no,active,2025-07-26
+stu-1558,student,BSc Biotechnology,year 3,no,active,2024-07-10
+stu-1559,student,BA English,year 3,no,active,2024-07-20
+stu-1560,student,BSc Biotechnology,year 1,no,active,2026-07-18
+stu-1561,student,BCom,year 2,no,active,2025-07-05
+stu-1562,student,BA English,year 2,no,active,2025-07-17
+stu-1563,student,BCom,year 3,no,active,2024-07-25
+stu-1564,student,BSc Computer Science,year 2,no,active,2025-07-11
+stu-1565,student,BBA,year 2,no,active,2025-07-11
+stu-1566,student,BBA,year 1,no,active,2026-07-22
+stu-1567,student,BSc Biotechnology,year 3,no,active,2024-07-16
+stu-1568,student,BSc Biotechnology,year 2,no,active,2025-07-06
+stu-1569,student,BA English,year 3,no,active,2024-07-07
+stu-1570,student,BSc Biotechnology,year 3,no,active,2024-07-06
+stu-1571,student,BBA,year 3,no,active,2024-07-26
+stu-1572,student,BSc Computer Science,year 1,no,active,2026-07-28
+stu-1573,student,BSc Computer Science,year 2,no,active,2025-07-20
+stu-1574,student,BBA,year 2,no,active,2025-07-27
+stu-1575,student,BCom,year 3,no,active,2024-07-04
+stu-1576,student,BSc Biotechnology,year 3,no,active,2024-07-10
+stu-1577,student,BSc Biotechnology,year 2,no,active,2025-07-08
+stu-1578,student,BBA,year 2,no,active,2025-07-15
+stu-1579,student,BA English,year 3,no,active,2024-07-25
+stu-1580,student,BSc Computer Science,year 1,no,active,2026-07-10
+stu-1581,student,BBA,year 3,no,active,2024-07-14
+stu-1582,student,BCom,year 2,no,active,2025-07-20
+stu-1583,student,BBA,year 3,no,active,2024-07-02
+stu-1584,student,BSc Biotechnology,year 2,no,active,2025-07-27
+stu-1585,student,BSc Biotechnology,year 2,no,active,2025-07-22
+stu-1586,student,BSc Biotechnology,year 3,no,active,2024-07-05
+stu-1587,student,BA English,year 1,no,active,2026-07-02
+stu-1588,student,BSc Computer Science,year 2,no,active,2025-07-26
+stu-1589,student,BSc Computer Science,year 2,no,active,2025-07-26
+stu-1590,student,BSc Biotechnology,year 2,no,active,2025-07-15
+stu-1591,student,BCom,year 1,no,active,2026-07-03
+stu-1592,student,BBA,year 1,no,active,2026-07-10
+stu-1593,student,BSc Biotechnology,year 2,no,active,2025-07-08
+stu-1594,student,BSc Biotechnology,year 2,no,active,2025-07-03
+stu-1595,student,BCom,year 1,no,active,2026-07-17
+stu-1596,student,BSc Biotechnology,year 3,no,active,2024-07-13
+stu-1597,student,BSc Biotechnology,year 3,no,active,2024-07-01
+stu-1598,student,BSc Computer Science,year 2,no,active,2025-07-02
+stu-1599,student,BA English,year 1,no,active,2026-07-05
+stu-1600,student,BBA,year 2,no,active,2025-07-01
+stu-1601,student,BCom,year 2,no,active,2025-07-17
+stu-1602,student,BBA,year 3,no,active,2024-07-19
+stu-1603,student,BSc Biotechnology,year 2,no,active,2025-07-13
+stu-1604,student,BBA,year 3,no,active,2024-07-11
+stu-1605,student,BCom,year 1,no,active,2026-07-23
+stu-1606,student,BBA,year 3,no,active,2024-07-26
+stu-1607,student,BCom,year 2,no,active,2025-07-24
+stu-1608,student,BCom,year 2,no,active,2025-07-09
+stu-1609,student,BCom,year 1,no,active,2026-07-27
+stu-1610,student,BBA,year 1,no,active,2026-07-27
+stu-1611,student,BA English,year 3,no,active,2024-07-17
+stu-1612,student,BSc Biotechnology,year 1,no,active,2026-07-04
+stu-1613,student,BSc Computer Science,year 1,no,active,2026-07-11
+stu-1614,student,BA English,year 3,no,active,2024-07-03
+stu-1615,student,BA English,year 1,no,active,2026-07-22
+stu-1616,student,BSc Biotechnology,year 1,no,active,2026-07-20
+stu-1617,student,BSc Biotechnology,year 3,no,active,2024-07-08
+stu-1618,student,BCom,year 2,no,active,2025-07-07
+stu-1619,student,BSc Computer Science,year 2,no,active,2025-07-13
+stu-1620,student,BA English,year 2,no,active,2025-07-01
+stu-1621,student,BA English,year 3,no,active,2024-07-27
+stu-1622,student,BA English,year 3,no,active,2024-07-08
+stu-1623,student,BBA,year 2,no,active,2025-07-22
+stu-1624,student,BA English,year 2,no,active,2025-07-25
+stu-1625,student,BCom,year 2,no,active,2025-07-01
+stu-1626,student,BSc Biotechnology,year 2,no,active,2025-07-13
+stu-1627,student,BA English,year 3,no,active,2024-07-23
+stu-1628,student,BSc Biotechnology,year 2,no,active,2025-07-20
+stu-1629,student,BBA,year 3,no,active,2024-07-23
+stu-1630,student,BCom,year 3,no,active,2024-07-13
+stu-1631,student,BSc Computer Science,year 2,no,active,2025-07-22
+stu-1632,student,BSc Biotechnology,year 1,no,active,2026-07-02
+stu-1633,student,BA English,year 2,no,active,2025-07-16
+stu-1634,student,BCom,year 3,no,active,2024-07-24
+stu-1635,student,BSc Biotechnology,year 1,no,active,2026-07-13
+stu-1636,student,BSc Computer Science,year 2,no,active,2025-07-13
+stu-1637,student,BSc Biotechnology,year 1,no,active,2026-07-16
+stu-1638,student,BSc Biotechnology,year 2,no,active,2025-07-16
+stu-1639,student,BCom,year 3,no,active,2024-07-17
+stu-1640,student,BSc Biotechnology,year 3,no,active,2024-07-15
+stu-1641,student,BSc Biotechnology,year 1,no,active,2026-07-18
+stu-1642,student,BSc Computer Science,year 1,no,active,2026-07-22
+stu-1643,student,BBA,year 3,no,active,2024-07-27
+stu-1644,student,BSc Biotechnology,year 2,no,active,2025-07-01
+stu-1645,student,BCom,year 1,no,active,2026-07-20
+stu-1646,student,BCom,year 1,no,active,2026-07-25
+stu-1647,student,BSc Computer Science,year 1,no,active,2026-07-26
+stu-1648,student,BA English,year 2,no,active,2025-07-03
+stu-1649,student,BA English,year 3,no,active,2024-07-04
+stu-1650,student,BBA,year 3,no,active,2024-07-12
+stu-1651,student,BA English,year 3,no,active,2024-07-05
+stu-1652,student,BBA,year 1,no,active,2026-07-06
+stu-1653,student,BSc Computer Science,year 1,no,active,2026-07-04
+stu-1654,student,BA English,year 3,no,active,2024-07-25
+stu-1655,student,BBA,year 3,no,active,2024-07-10
+stu-1656,student,BSc Biotechnology,year 2,no,active,2025-07-01
+stu-1657,student,BSc Biotechnology,year 1,no,active,2026-07-25
+stu-1658,student,BSc Biotechnology,year 3,no,active,2024-07-08
+stu-1659,student,BBA,year 2,no,active,2025-07-06
+stu-1660,student,BCom,year 3,no,active,2024-07-12
+stu-1661,student,BCom,year 3,no,active,2024-07-08
+stu-1662,student,BSc Computer Science,year 2,no,active,2025-07-28
+stu-1663,student,BSc Computer Science,year 1,no,active,2026-07-21
+stu-1664,student,BCom,year 3,no,active,2024-07-04
+stu-1665,student,BBA,year 2,no,active,2025-07-04
+stu-1666,student,BCom,year 1,no,active,2026-07-05
+stu-1667,student,BBA,year 3,no,active,2024-07-21
+stu-1668,student,BSc Computer Science,year 3,no,active,2024-07-05
+stu-1669,student,BA English,year 2,no,active,2025-07-09
+stu-1670,student,BSc Computer Science,year 2,no,active,2025-07-02
+stu-1671,student,BCom,year 3,no,active,2024-07-22
+stu-1672,student,BA English,year 3,no,active,2024-07-10
+stu-1673,student,BA English,year 3,no,active,2024-07-01
+stu-1674,student,BCom,year 1,no,active,2026-07-16
+stu-1675,student,BSc Biotechnology,year 1,no,active,2026-07-08
+stu-1676,student,BCom,year 3,no,active,2024-07-28
+stu-1677,student,BCom,year 1,no,active,2026-07-07
+stu-1678,student,BCom,year 1,no,active,2026-07-12
+stu-1679,student,BSc Computer Science,year 3,no,active,2024-07-16
+stu-1680,student,BSc Biotechnology,year 3,no,active,2024-07-20
+stu-1681,student,BSc Computer Science,year 3,no,active,2024-07-01
+stu-1682,student,BBA,year 2,no,active,2025-07-10
+stu-1683,student,BBA,year 1,no,active,2026-07-26
+stu-1684,student,BSc Biotechnology,year 3,no,active,2024-07-02
+stu-1685,student,BSc Biotechnology,year 3,no,active,2024-07-21
+stu-1686,student,BSc Computer Science,year 3,no,active,2024-07-15
+stu-1687,student,BSc Biotechnology,year 2,no,active,2025-07-10
+stu-1688,student,BSc Computer Science,year 3,no,active,2024-07-26
+stu-1689,student,BBA,year 1,no,active,2026-07-19
+stu-1690,student,BCom,year 1,no,active,2026-07-26
+stu-1691,student,BSc Computer Science,year 2,no,active,2025-07-03
+stu-1692,student,BCom,year 1,no,active,2026-07-15
+stu-1693,student,BSc Biotechnology,year 3,no,active,2024-07-25
+stu-1694,student,BSc Biotechnology,year 3,no,active,2024-07-04
+stu-1695,student,BSc Computer Science,year 3,no,active,2024-07-02
+stu-1696,student,BSc Computer Science,year 3,no,active,2024-07-13
+stu-1697,student,BBA,year 3,no,active,2024-07-02
+stu-1698,student,BBA,year 1,no,active,2026-07-13
+stu-1699,student,BSc Biotechnology,year 1,no,active,2026-07-20
+stu-1700,student,BA English,year 3,no,active,2024-07-27
+stu-1701,student,BSc Computer Science,year 2,no,active,2025-07-17
+stu-1702,student,BBA,year 3,no,active,2024-07-19
+stu-1703,student,BSc Biotechnology,year 2,no,active,2025-07-15
+stu-1704,student,BSc Biotechnology,year 3,no,active,2024-07-24
+stu-1705,student,BSc Computer Science,year 2,no,active,2025-07-04
+stu-1706,student,BSc Computer Science,year 2,no,active,2025-07-25
+stu-1707,student,BBA,year 2,no,active,2025-07-05
+stu-1708,student,BSc Biotechnology,year 1,no,active,2026-07-15
+stu-1709,student,BCom,year 2,no,active,2025-07-12
+stu-1710,student,BSc Biotechnology,year 3,no,active,2024-07-04
+stu-1711,student,BA English,year 1,no,active,2026-07-24
+stu-1712,student,BA English,year 2,no,active,2025-07-14
+stu-1713,student,BSc Computer Science,year 3,no,active,2024-07-18
+stu-1714,student,BSc Computer Science,year 2,no,active,2025-07-23
+stu-1715,student,BA English,year 2,no,active,2025-07-23
+stu-1716,student,BSc Biotechnology,year 3,no,active,2024-07-21
+stu-1717,student,BCom,year 3,no,active,2024-07-04
+stu-1718,student,BA English,year 3,no,active,2024-07-24
+stu-1719,student,BA English,year 1,no,active,2026-07-24
+stu-1720,student,BSc Biotechnology,year 1,no,active,2026-07-03
+stu-1721,student,BBA,year 3,no,active,2024-07-18
+stu-1722,student,BCom,year 2,no,active,2025-07-06
+stu-1723,student,BSc Biotechnology,year 3,no,active,2024-07-05
+stu-1724,student,BSc Biotechnology,year 2,no,active,2025-07-04
+stu-1725,student,BSc Biotechnology,year 2,no,active,2025-07-15
+stu-1726,student,BSc Computer Science,year 1,no,active,2026-07-07
+stu-1727,student,BA English,year 2,no,active,2025-07-23
+stu-1728,student,BA English,year 1,no,active,2026-07-10
+stu-1729,student,BBA,year 2,no,active,2025-07-09
+stu-1730,student,BCom,year 1,no,active,2026-07-06
+stu-1731,student,BSc Computer Science,year 3,no,active,2024-07-10
+stu-1732,student,BSc Biotechnology,year 2,no,active,2025-07-19
+stu-1733,student,BBA,year 3,no,active,2024-07-12
+stu-1734,student,BBA,year 3,no,active,2024-07-26
+stu-1735,student,BSc Computer Science,year 2,no,active,2025-07-20
+stu-1736,student,BBA,year 3,no,active,2024-07-10
+stu-1737,student,BBA,year 1,no,active,2026-07-23
+stu-1738,student,BBA,year 1,no,active,2026-07-06
+stu-1739,student,BBA,year 2,no,active,2025-07-16
+stu-1740,student,BSc Computer Science,year 1,no,active,2026-07-09
+stu-1741,student,BCom,year 2,no,active,2025-07-18
+stu-1742,student,BCom,year 1,no,active,2026-07-19
+stu-1743,student,BA English,year 1,no,active,2026-07-18
+stu-1744,student,BA English,year 1,no,active,2026-07-12
+stu-1745,student,BA English,year 2,no,active,2025-07-03
+stu-1746,student,BSc Computer Science,year 2,no,active,2025-07-18
+stu-1747,student,BSc Computer Science,year 3,no,active,2024-07-25
+stu-1748,student,BSc Biotechnology,year 3,no,active,2024-07-19
+stu-1749,student,BBA,year 2,no,active,2025-07-04
+stu-1750,student,BCom,year 1,no,active,2026-07-25
+stu-1751,student,BA English,year 1,no,active,2026-07-08
+stu-1752,student,BA English,year 1,no,active,2026-07-12
+stu-1753,student,BSc Computer Science,year 3,no,active,2024-07-16
+stu-1754,student,BBA,year 1,no,active,2026-07-25
+stu-1755,student,BA English,year 2,no,active,2025-07-08
+stu-1756,student,BSc Biotechnology,year 2,no,active,2025-07-03
+stu-1757,student,BA English,year 2,no,active,2025-07-27
+stu-1758,student,BSc Biotechnology,year 2,no,active,2025-07-27
+stu-1759,student,BCom,year 3,no,active,2024-07-20
+stu-1760,student,BBA,year 2,no,active,2025-07-24
+stu-1761,student,BBA,year 2,no,active,2025-07-07
+stu-1762,student,BCom,year 1,no,active,2026-07-17
+stu-1763,student,BSc Biotechnology,year 1,no,active,2026-07-10
+stu-1764,student,BSc Biotechnology,year 3,no,active,2024-07-26
+stu-1765,student,BBA,year 1,no,active,2026-07-26
+stu-1766,student,BBA,year 3,no,active,2024-07-25
+stu-1767,student,BBA,year 1,no,active,2026-07-15
+stu-1768,student,BA English,year 1,no,active,2026-07-23
+stu-1769,student,BBA,year 1,no,active,2026-07-20
+stu-1770,student,BBA,year 1,no,active,2026-07-08
+stu-1771,student,BBA,year 1,no,active,2026-07-12
+stu-1772,student,BA English,year 2,no,active,2025-07-24
+stu-1773,student,BCom,year 3,no,active,2024-07-16
+stu-1774,student,BCom,year 3,no,active,2024-07-02
+stu-1775,student,BCom,year 1,no,active,2026-07-21
+stu-1776,student,BBA,year 2,no,active,2025-07-07
+stu-1777,student,BSc Computer Science,year 3,no,active,2024-07-28
+stu-1778,student,BBA,year 1,no,active,2026-07-22
+stu-1779,student,BBA,year 1,no,active,2026-07-26
+stu-1780,student,BSc Computer Science,year 3,no,active,2024-07-16
+stu-1781,student,BA English,year 3,no,active,2024-07-03
+stu-1782,student,BCom,year 2,no,active,2025-07-28
+stu-1783,student,BSc Computer Science,year 1,no,active,2026-07-01
+stu-1784,student,BSc Computer Science,year 1,no,active,2026-07-08
+stu-1785,student,BBA,year 1,no,active,2026-07-22
+stu-1786,student,BBA,year 3,no,active,2024-07-26
+stu-1787,student,BBA,year 3,no,active,2024-07-01
+stu-1788,student,BSc Computer Science,year 3,no,active,2024-07-05
+stu-1789,student,BSc Computer Science,year 3,no,active,2024-07-25
+stu-1790,student,BBA,year 1,no,active,2026-07-18
+stu-1791,student,BA English,year 3,no,active,2024-07-08
+stu-1792,student,BA English,year 2,no,active,2025-07-09
+stu-1793,student,BCom,year 3,no,active,2024-07-11
+stu-1794,student,BSc Computer Science,year 1,no,active,2026-07-15
+stu-1795,student,BA English,year 1,no,active,2026-07-25
+stu-1796,student,BBA,year 1,no,active,2026-07-01
+stu-1797,student,BA English,year 1,no,active,2026-07-10
+stu-1798,student,BBA,year 1,no,active,2026-07-15
+stu-1799,student,BA English,year 2,no,active,2025-07-20
+stu-1800,student,BSc Biotechnology,year 1,no,active,2026-07-14
+stu-1801,student,BSc Biotechnology,year 1,no,active,2026-07-19
+stu-1802,student,BA English,year 1,no,active,2026-07-11
+stu-1803,student,BSc Computer Science,year 2,no,active,2025-07-03
+stu-1804,student,BSc Biotechnology,year 2,no,active,2025-07-06
+stu-1805,student,BBA,year 2,no,active,2025-07-13
+stu-1806,student,BA English,year 3,no,active,2024-07-01
+stu-1807,student,BSc Computer Science,year 1,no,active,2026-07-05
+stu-1808,student,BCom,year 2,no,active,2025-07-16
+stu-1809,student,BA English,year 1,no,active,2026-07-02
+stu-1810,student,BSc Biotechnology,year 3,no,active,2024-07-13
+stu-1811,student,BA English,year 1,no,active,2026-07-03
+stu-1812,student,BBA,year 3,no,active,2024-07-06
+stu-1813,student,BCom,year 2,no,active,2025-07-26
+stu-1814,student,BA English,year 3,no,active,2024-07-07
+stu-1815,student,BA English,year 1,no,active,2026-07-12
+stu-1816,student,BSc Biotechnology,year 3,no,active,2024-07-24
+stu-1817,student,BA English,year 2,no,active,2025-07-20
+stu-1818,student,BCom,year 1,no,active,2026-07-18
+stu-1819,student,BCom,year 2,no,active,2025-07-14
+stu-1820,student,BBA,year 2,no,active,2025-07-28
+stu-1821,student,BSc Biotechnology,year 2,no,active,2025-07-22
+stu-1822,student,BBA,year 2,no,active,2025-07-28
+stu-1823,student,BCom,year 2,no,active,2025-07-22
+stu-1824,student,BSc Computer Science,year 2,no,active,2025-07-26
+stu-1825,student,BSc Computer Science,year 3,no,active,2024-07-02
+stu-1826,student,BSc Biotechnology,year 2,no,active,2025-07-23
+stu-1827,student,BSc Computer Science,year 1,no,active,2026-07-05
+stu-1828,student,BBA,year 2,no,active,2025-07-26
+stu-1829,student,BBA,year 3,no,active,2024-07-19
+stu-1830,student,BBA,year 2,no,active,2025-07-15
+stu-1831,student,BSc Computer Science,year 1,no,active,2026-07-12
+stu-1832,student,BSc Computer Science,year 3,no,active,2024-07-25
+stu-1833,student,BBA,year 1,no,active,2026-07-17
+stu-1834,student,BSc Biotechnology,year 3,no,active,2024-07-12
+stu-1835,student,BBA,year 2,no,active,2025-07-07
+stu-1836,student,BSc Biotechnology,year 2,no,active,2025-07-22
+stu-1837,student,BSc Computer Science,year 3,no,active,2024-07-14
+stu-1838,student,BBA,year 1,no,active,2026-07-20
+stu-1839,student,BSc Computer Science,year 1,no,active,2026-07-13
+stu-1840,student,BSc Computer Science,year 2,no,active,2025-07-28
+stu-1841,student,BSc Biotechnology,year 1,no,active,2026-07-13
+stu-1842,student,BCom,year 3,no,active,2024-07-01
+stu-1843,student,BSc Computer Science,year 3,no,active,2024-07-19
+stu-1844,student,BSc Computer Science,year 2,no,active,2025-07-05
+stu-1845,student,BCom,year 3,no,active,2024-07-08
+stu-1846,student,BSc Computer Science,year 1,no,active,2026-07-06
+stu-1847,student,BSc Biotechnology,year 1,no,active,2026-07-19
+stu-1848,student,BA English,year 1,no,active,2026-07-23
+stu-1849,student,BA English,year 2,no,active,2025-07-22
+stu-1850,student,BSc Computer Science,year 2,no,active,2025-07-20
+stu-1851,student,BSc Biotechnology,year 2,no,active,2025-07-22
+stu-1852,student,BA English,year 2,no,active,2025-07-08
+stu-1853,student,BBA,year 2,no,active,2025-07-28
+stu-1854,student,BSc Biotechnology,year 3,no,active,2024-07-10
+stu-1855,student,BA English,year 2,no,active,2025-07-10
+stu-1856,student,BCom,year 1,no,active,2026-07-04
+stu-1857,student,BBA,year 1,no,active,2026-07-17
+stu-1858,student,BA English,year 3,no,active,2024-07-16
+stu-1859,student,BSc Computer Science,year 1,no,active,2026-07-22
+stu-1860,student,BCom,year 3,no,active,2024-07-23
+stu-1861,student,BSc Computer Science,year 2,no,active,2025-07-28
+stu-1862,student,BCom,year 3,no,active,2024-07-25
+stu-1863,student,BA English,year 3,no,active,2024-07-14
+stu-1864,student,BSc Biotechnology,year 2,no,active,2025-07-23
+stu-1865,student,BSc Computer Science,year 1,no,active,2026-07-16
+stu-1866,student,BSc Biotechnology,year 1,no,active,2026-07-08
+stu-1867,student,BBA,year 3,no,active,2024-07-04
+stu-1868,student,BCom,year 3,no,active,2024-07-18
+stu-1869,student,BSc Biotechnology,year 3,no,active,2024-07-05
+stu-1870,student,BCom,year 2,no,active,2025-07-06
+stu-1871,student,BSc Computer Science,year 2,no,active,2025-07-26
+stu-1872,student,BCom,year 3,no,active,2024-07-12
+stu-1873,student,BCom,year 1,no,active,2026-07-03
+stu-1874,student,BCom,year 1,no,active,2026-07-18
+stu-1875,student,BSc Biotechnology,year 2,no,active,2025-07-22
+stu-1876,student,BA English,year 1,no,active,2026-07-17
+stu-1877,student,BSc Computer Science,year 1,no,active,2026-07-06
+stu-1878,student,BSc Computer Science,year 3,no,active,2024-07-11
+stu-1879,student,BBA,year 3,no,active,2024-07-16
+stu-1880,student,BSc Computer Science,year 1,no,active,2026-07-12
+stu-1881,student,BSc Biotechnology,year 2,no,active,2025-07-02
+stu-1882,student,BSc Computer Science,year 2,no,active,2025-07-02
+stu-1883,student,BA English,year 1,no,active,2026-07-08
+stu-1884,student,BSc Biotechnology,year 3,no,active,2024-07-03
+stu-1885,student,BSc Biotechnology,year 3,no,active,2024-07-09
+stu-1886,student,BCom,year 2,no,active,2025-07-26
+stu-1887,student,BCom,year 3,no,active,2024-07-17
+stu-1888,student,BSc Biotechnology,year 2,no,active,2025-07-26
+stu-1889,student,BSc Computer Science,year 3,no,active,2024-07-05
+stu-1890,student,BBA,year 2,no,active,2025-07-01
+stu-1891,student,BA English,year 3,no,active,2024-07-26
+stu-1892,student,BBA,year 3,no,active,2024-07-07
+stu-1893,student,BCom,year 3,no,active,2024-07-13
+stu-1894,student,BBA,year 1,no,active,2026-07-22
+stu-1895,student,BSc Computer Science,year 2,no,active,2025-07-27
+stu-1896,student,BSc Biotechnology,year 1,no,active,2026-07-24
+stu-1897,student,BSc Biotechnology,year 2,no,active,2025-07-14
+stu-1898,student,BSc Biotechnology,year 3,no,active,2024-07-13
+stu-1899,student,BSc Biotechnology,year 2,no,active,2025-07-23
+stu-1900,student,BSc Biotechnology,year 1,no,active,2026-07-16
+stu-1901,student,BCom,year 1,no,active,2026-07-22
+stu-1902,student,BA English,year 3,no,active,2024-07-22
+stu-1903,student,BA English,year 3,no,active,2024-07-23
+stu-1904,student,BBA,year 3,no,active,2024-07-15
+stu-1905,student,BA English,year 3,no,active,2024-07-08
+stu-1906,student,BSc Computer Science,year 2,no,active,2025-07-23
+stu-1907,student,BBA,year 2,no,active,2025-07-23
+stu-1908,student,BSc Computer Science,year 1,no,active,2026-07-20
+stu-1909,student,BSc Biotechnology,year 2,no,active,2025-07-09
+stu-1910,student,BSc Computer Science,year 2,no,active,2025-07-21
+stu-1911,student,BA English,year 2,no,active,2025-07-01
+stu-1912,student,BA English,year 2,no,active,2025-07-23
+stu-1913,student,BCom,year 1,no,active,2026-07-23
+stu-1914,student,BSc Biotechnology,year 1,no,active,2026-07-08
+stu-1915,student,BBA,year 2,no,active,2025-07-23
+stu-1916,student,BSc Biotechnology,year 2,no,active,2025-07-06
+stu-1917,student,BBA,year 3,no,active,2024-07-06
+stu-1918,student,BSc Biotechnology,year 2,no,active,2025-07-24
+stu-1919,student,BCom,year 1,no,active,2026-07-22
+stu-1920,student,BCom,year 2,no,active,2025-07-24
+stu-1921,student,BBA,year 1,no,active,2026-07-18
+stu-1922,student,BSc Computer Science,year 3,no,active,2024-07-18
+stu-1923,student,BA English,year 3,no,active,2024-07-03
+stu-1924,student,BCom,year 3,no,active,2024-07-25
+stu-1925,student,BSc Computer Science,year 3,no,active,2024-07-24
+stu-1926,student,BA English,year 1,no,active,2026-07-08
+stu-1927,student,BSc Computer Science,year 2,no,active,2025-07-28
+stu-1928,student,BA English,year 2,no,active,2025-07-21
+stu-1929,student,BA English,year 2,no,active,2025-07-28
+stu-1930,student,BSc Biotechnology,year 1,no,active,2026-07-18
+stu-1931,student,BSc Biotechnology,year 3,no,active,2024-07-14
+stu-1932,student,BA English,year 2,no,active,2025-07-05
+stu-1933,student,BSc Biotechnology,year 3,no,active,2024-07-04
+stu-1934,student,BBA,year 1,no,active,2026-07-04
+stu-1935,student,BA English,year 2,no,active,2025-07-05
+stu-1936,student,BSc Biotechnology,year 3,no,active,2024-07-05
+stu-1937,student,BBA,year 2,no,active,2025-07-08
+stu-1938,student,BBA,year 3,no,active,2024-07-15
+stu-1939,student,BA English,year 1,no,active,2026-07-18
+stu-1940,student,BA English,year 3,no,active,2024-07-26
+stu-1941,student,BSc Biotechnology,year 3,no,active,2024-07-18
+stu-1942,student,BSc Computer Science,year 3,no,active,2024-07-24
+stu-1943,student,BSc Computer Science,year 1,no,active,2026-07-19
+stu-1944,student,BCom,year 3,no,active,2024-07-08
+stu-1945,student,BSc Computer Science,year 2,no,active,2025-07-14
+stu-1946,student,BSc Computer Science,year 2,no,active,2025-07-13
+stu-1947,student,BSc Biotechnology,year 2,no,active,2025-07-17
+stu-1948,student,BA English,year 2,no,active,2025-07-11
+stu-1949,student,BSc Biotechnology,year 3,no,active,2024-07-04
+stu-1950,student,BSc Biotechnology,year 1,no,active,2026-07-10
+stu-1951,student,BSc Biotechnology,year 3,no,active,2024-07-28
+stu-1952,student,BBA,year 3,no,active,2024-07-19
+stu-1953,student,BSc Biotechnology,year 2,no,active,2025-07-05
+stu-1954,student,BCom,year 1,no,active,2026-07-05
+stu-1955,student,BCom,year 3,no,active,2024-07-02
+stu-1956,student,BSc Biotechnology,year 1,no,active,2026-07-24
+stu-1957,student,BBA,year 1,no,active,2026-07-20
+stu-1958,student,BSc Biotechnology,year 1,no,active,2026-07-22
+stu-1959,student,BSc Biotechnology,year 2,no,active,2025-07-07
+stu-1960,student,BCom,year 1,no,active,2026-07-13
+stu-1961,student,BSc Biotechnology,year 2,no,active,2025-07-15
+stu-1962,student,BCom,year 3,no,active,2024-07-07
+stu-1963,student,BA English,year 2,no,active,2025-07-27
+stu-1964,student,BA English,year 2,no,active,2025-07-12
+stu-1965,student,BA English,year 2,no,active,2025-07-15
+stu-1966,student,BCom,year 1,no,active,2026-07-10
+stu-1967,student,BSc Computer Science,year 3,no,active,2024-07-28
+stu-1968,student,BSc Computer Science,year 2,no,active,2025-07-03
+stu-1969,student,BBA,year 3,no,active,2024-07-16
+stu-1970,student,BSc Computer Science,year 2,no,active,2025-07-26
+stu-1971,student,BSc Computer Science,year 1,no,active,2026-07-12
+stu-1972,student,BSc Biotechnology,year 3,no,active,2024-07-20
+stu-1973,student,BSc Biotechnology,year 2,no,active,2025-07-19
+stu-1974,student,BSc Computer Science,year 2,no,active,2025-07-05
+stu-1975,student,BSc Computer Science,year 2,no,active,2025-07-26
+stu-1976,student,BSc Computer Science,year 1,no,active,2026-07-10
+stu-1977,student,BCom,year 3,no,active,2024-07-28
+stu-1978,student,BA English,year 2,no,active,2025-07-21
+stu-1979,student,BBA,year 1,no,active,2026-07-08
+stu-1980,student,BBA,year 2,no,active,2025-07-09
+stu-1981,student,BBA,year 1,no,active,2026-07-10
+stu-1982,student,BA English,year 2,no,active,2025-07-19
+stu-1983,student,BCom,year 3,no,active,2024-07-23
+stu-1984,student,BSc Biotechnology,year 2,no,active,2025-07-15
+stu-1985,student,BA English,year 2,no,active,2025-07-03
+stu-1986,student,BSc Biotechnology,year 1,no,active,2026-07-11
+stu-1987,student,BSc Computer Science,year 1,no,active,2026-07-11
+stu-1988,student,BSc Biotechnology,year 3,no,active,2024-07-02
+stu-1989,student,BSc Biotechnology,year 3,no,active,2024-07-09
+stu-1990,student,BA English,year 1,no,active,2026-07-03
+stu-1991,student,BSc Biotechnology,year 2,no,active,2025-07-13
+stu-1992,student,BBA,year 1,no,active,2026-07-16
+stu-1993,student,BCom,year 1,no,active,2026-07-24
+stu-1994,student,BSc Biotechnology,year 2,no,active,2025-07-21
+stu-1995,student,BSc Computer Science,year 2,no,active,2025-07-09
+stu-1996,student,BBA,year 1,no,active,2026-07-06
+stu-1997,student,BSc Computer Science,year 2,no,active,2025-07-23
+stu-1998,student,BBA,year 3,no,active,2024-07-09
+stu-1999,student,BSc Computer Science,year 3,no,active,2024-07-07
+stu-2000,student,BCom,year 1,no,active,2026-07-27
+stu-2001,student,BBA,year 3,no,active,2024-07-13
+stu-2002,student,BA English,year 2,no,active,2025-07-02
+stu-2003,student,BSc Biotechnology,year 2,no,active,2025-07-01
+stu-2004,student,BBA,year 3,no,active,2024-07-17
+stu-2005,student,BA English,year 1,no,active,2026-07-01
+stu-2006,student,BCom,year 2,no,active,2025-07-24
+stu-2007,student,BSc Biotechnology,year 2,no,active,2025-07-21
+stu-2008,student,BBA,year 1,no,active,2026-07-16
+stu-2009,student,BSc Computer Science,year 2,no,active,2025-07-02
+stu-2010,student,BSc Computer Science,year 3,no,active,2024-07-16
+stu-2011,student,BSc Computer Science,year 1,no,active,2026-07-24
+stu-2012,student,BCom,year 1,no,active,2026-07-27
+stu-2013,student,BSc Computer Science,year 3,no,active,2024-07-26
+stu-2014,student,BSc Biotechnology,year 3,no,active,2024-07-12
+stu-2015,student,BSc Biotechnology,year 3,no,active,2024-07-17
+stu-2016,student,BBA,year 2,no,active,2025-07-17
+stu-2017,student,BCom,year 1,no,active,2026-07-11
+stu-2018,student,BCom,year 2,no,active,2025-07-07
+stu-2019,student,BSc Biotechnology,year 1,no,active,2026-07-10
+stu-2020,student,BSc Biotechnology,year 3,no,active,2024-07-26
+stu-2021,student,BSc Computer Science,year 3,no,active,2024-07-14
+stu-2022,student,BBA,year 3,no,active,2024-07-03
+stu-2023,student,BA English,year 3,no,active,2024-07-27
+stu-2024,student,BA English,year 1,no,active,2026-07-12
+stu-2025,student,BSc Biotechnology,year 3,no,active,2024-07-15
+stu-2026,student,BCom,year 2,no,active,2025-07-14
+stu-2027,student,BSc Computer Science,year 2,no,active,2025-07-09
+stu-2028,student,BSc Computer Science,year 3,no,active,2024-07-23
+stu-2029,student,BA English,year 3,no,active,2024-07-18
+stu-2030,student,BSc Biotechnology,year 1,no,active,2026-07-17
+stu-2031,student,BSc Biotechnology,year 1,no,active,2026-07-02
+stu-2032,student,BA English,year 2,no,active,2025-07-06
+stu-2033,student,BCom,year 1,no,active,2026-07-08
+stu-2034,student,BSc Computer Science,year 3,no,active,2024-07-22
+stu-2035,student,BA English,year 3,no,active,2024-07-04
+stu-2036,student,BA English,year 3,no,active,2024-07-11
+stu-2037,student,BBA,year 3,no,active,2024-07-24
+stu-2038,student,BCom,year 1,no,active,2026-07-02
+stu-2039,student,BBA,year 3,no,active,2024-07-11
+stu-2040,student,BSc Computer Science,year 2,no,active,2025-07-21
+stu-2041,student,BSc Biotechnology,year 3,no,active,2024-07-02
+stu-2042,student,BCom,year 2,no,active,2025-07-22
+stu-2043,student,BBA,year 3,no,active,2024-07-21
+stu-2044,student,BSc Computer Science,year 1,no,active,2026-07-23
+stu-2045,student,BSc Computer Science,year 1,no,active,2026-07-18
+stu-2046,student,BCom,year 1,no,active,2026-07-11
+stu-2047,student,BA English,year 1,no,active,2026-07-15
+stu-2048,student,BSc Biotechnology,year 1,no,active,2026-07-21
+stu-2049,student,BBA,year 1,no,active,2026-07-13
+stu-2050,student,BA English,year 1,no,active,2026-07-26
+stu-2051,student,BSc Computer Science,year 2,no,active,2025-07-26
+stu-2052,student,BBA,year 3,no,active,2024-07-13
+stu-2053,student,BBA,year 2,no,active,2025-07-22
+stu-2054,student,BCom,year 3,no,active,2024-07-09
+stu-2055,student,BSc Biotechnology,year 3,no,active,2024-07-16
+stu-2056,student,BBA,year 3,no,active,2024-07-25
+stu-2057,student,BCom,year 2,no,active,2025-07-28
+stu-2058,student,BA English,year 1,no,active,2026-07-01
+stu-2059,student,BSc Biotechnology,year 3,no,active,2024-07-20
+stu-2060,student,BBA,year 3,no,active,2024-07-03
+stu-2061,student,BSc Computer Science,year 1,no,active,2026-07-09
+stu-2062,student,BA English,year 1,no,active,2026-07-13
+stu-2063,student,BSc Computer Science,year 3,no,active,2024-07-24
+stu-2064,student,BA English,year 2,no,active,2025-07-14
+stu-2065,student,BA English,year 3,no,active,2024-07-12
+stu-2066,student,BSc Computer Science,year 1,no,active,2026-07-24
+stu-2067,student,BBA,year 1,no,active,2026-07-13
+stu-2068,student,BBA,year 3,no,active,2024-07-23
+stu-2069,student,BA English,year 2,no,active,2025-07-04
+stu-2070,student,BBA,year 1,no,active,2026-07-26
+stu-2071,student,BA English,year 2,no,active,2025-07-26
+stu-2072,student,BSc Computer Science,year 1,no,active,2026-07-18
+stu-2073,student,BBA,year 3,no,active,2024-07-08
+stu-2074,student,BCom,year 3,no,active,2024-07-23
+stu-2075,student,BSc Biotechnology,year 3,no,active,2024-07-02
+stu-2076,student,BBA,year 1,no,active,2026-07-27
+stu-2077,student,BSc Computer Science,year 1,no,active,2026-07-25
+stu-2078,student,BBA,year 2,no,active,2025-07-09
+stu-2079,student,BA English,year 3,no,active,2024-07-01
+stu-2080,student,BA English,year 2,no,active,2025-07-28
+stu-2081,student,BSc Computer Science,year 1,no,active,2026-07-05
+stu-2082,student,BBA,year 1,no,active,2026-07-21
+stu-2083,student,BSc Computer Science,year 3,no,active,2024-07-02
+stu-2084,student,BCom,year 2,no,active,2025-07-19
+stu-2085,student,BSc Computer Science,year 2,no,active,2025-07-03
+stu-2086,student,BSc Biotechnology,year 3,no,active,2024-07-14
+stu-2087,student,BA English,year 2,no,active,2025-07-05
+stu-2088,student,BCom,year 2,no,active,2025-07-12
+stu-2089,student,BBA,year 1,no,active,2026-07-23
+stu-2090,student,BA English,year 1,no,active,2026-07-19
+stu-2091,student,BSc Biotechnology,year 3,no,active,2024-07-27
+stu-2092,student,BSc Computer Science,year 2,no,active,2025-07-17
+stu-2093,student,BSc Computer Science,year 1,no,active,2026-07-19
+stu-2094,student,BSc Computer Science,year 2,no,active,2025-07-18
+stu-2095,student,BSc Computer Science,year 3,no,active,2024-07-17
+stu-2096,student,BSc Biotechnology,year 2,no,active,2025-07-02
+stu-2097,student,BA English,year 2,no,active,2025-07-11
+stu-2098,student,BA English,year 2,no,active,2025-07-06
+stu-2099,student,BSc Biotechnology,year 1,no,active,2026-07-08
+stu-2100,student,BA English,year 3,no,active,2024-07-13
+stu-2101,student,BCom,year 2,no,active,2025-07-19
+stu-2102,student,BCom,year 3,no,active,2024-07-03
+stu-2103,student,BCom,year 3,no,active,2024-07-27
+stu-2104,student,BSc Computer Science,year 2,no,active,2025-07-18
+stu-2105,student,BCom,year 3,no,active,2024-07-25
+stu-2106,student,BSc Computer Science,year 1,no,active,2026-07-06
+stu-2107,student,BCom,year 3,no,active,2024-07-16
+stu-2108,student,BA English,year 1,no,active,2026-07-10
+stu-2109,student,BA English,year 1,no,active,2026-07-07
+stu-2110,student,BSc Computer Science,year 3,no,active,2024-07-15
+stu-2111,student,BSc Biotechnology,year 3,no,active,2024-07-02
+stu-2112,student,BSc Computer Science,year 3,no,active,2024-07-16
+stu-2113,student,BA English,year 1,no,active,2026-07-10
+stu-2114,student,BBA,year 1,no,active,2026-07-23
+stu-2115,student,BSc Biotechnology,year 1,no,active,2026-07-03
+stu-2116,student,BSc Computer Science,year 3,no,active,2024-07-25
+stu-2117,student,BSc Computer Science,year 2,no,active,2025-07-23
+stu-2118,student,BCom,year 3,no,active,2024-07-26
+stu-2119,student,BBA,year 1,no,active,2026-07-18
+stu-2120,student,BBA,year 1,no,active,2026-07-28
+stu-2121,student,BSc Biotechnology,year 3,no,active,2024-07-10
+stu-2122,student,BSc Computer Science,year 1,no,active,2026-07-28
+stu-2123,student,BSc Biotechnology,year 3,no,active,2024-07-26
+stu-2124,student,BSc Computer Science,year 3,no,active,2024-07-24
+stu-2125,student,BA English,year 3,no,active,2024-07-14
+stu-2126,student,BCom,year 1,no,active,2026-07-24
+stu-2127,student,BBA,year 2,no,active,2025-07-02
+stu-2128,student,BSc Computer Science,year 2,no,active,2025-07-15
+stu-2129,student,BCom,year 3,no,active,2024-07-20
+stu-2130,student,BSc Computer Science,year 1,no,active,2026-07-25
+stu-2131,student,BCom,year 2,no,active,2025-07-20
+stu-2132,student,BCom,year 1,no,active,2026-07-13
+stu-2133,student,BA English,year 2,no,active,2025-07-09
+stu-2134,student,BCom,year 2,no,active,2025-07-20
+stu-2135,student,BA English,year 2,no,active,2025-07-25
+stu-2136,student,BCom,year 1,no,active,2026-07-20
+stu-2137,student,BBA,year 1,no,active,2026-07-23
+stu-2138,student,BA English,year 3,no,active,2024-07-06
+stu-2139,student,BSc Computer Science,year 1,no,active,2026-07-08
+stu-2140,student,BA English,year 2,no,active,2025-07-09
+stu-2141,student,BCom,year 3,no,active,2024-07-28
+stu-2142,student,BA English,year 3,no,active,2024-07-21
+stu-2143,student,BCom,year 1,no,active,2026-07-10
+stu-2144,student,BBA,year 2,no,active,2025-07-16
+stu-2145,student,BBA,year 3,no,active,2024-07-11
+stu-2146,student,BA English,year 2,no,active,2025-07-20
+stu-2147,student,BCom,year 2,no,active,2025-07-27
+stu-2148,student,BCom,year 1,no,active,2026-07-24
+stu-2149,student,BSc Computer Science,year 1,no,active,2026-07-12
+stu-2150,student,BSc Computer Science,year 3,no,active,2024-07-09
+stu-2151,student,BSc Biotechnology,year 1,no,active,2026-07-25
+stu-2152,student,BSc Computer Science,year 2,no,active,2025-07-20
+stu-2153,student,BSc Computer Science,year 3,no,active,2024-07-26
+stu-2154,student,BSc Biotechnology,year 2,no,active,2025-07-12
+stu-2155,student,BSc Computer Science,year 2,no,active,2025-07-09
+stu-2156,student,BA English,year 3,no,active,2024-07-03
+stu-2157,student,BBA,year 1,no,active,2026-07-17
+stu-2158,student,BCom,year 1,no,active,2026-07-12
+stu-2159,student,BCom,year 3,no,active,2024-07-20
+stu-2160,student,BCom,year 3,no,active,2024-07-10
+stu-2161,student,BBA,year 1,no,active,2026-07-10
+stu-2162,student,BSc Computer Science,year 2,no,active,2025-07-05
+stu-2163,student,BSc Computer Science,year 2,no,active,2025-07-10
+stu-2164,student,BSc Biotechnology,year 2,no,active,2025-07-09
+stu-2165,student,BBA,year 2,no,active,2025-07-20
+stu-2166,student,BSc Biotechnology,year 2,no,active,2025-07-28
+stu-2167,student,BCom,year 3,no,active,2024-07-23
+stu-2168,student,BA English,year 2,no,active,2025-07-23
+stu-2169,student,BCom,year 1,no,active,2026-07-06
+stu-2170,student,BBA,year 3,no,active,2024-07-19
+stu-2171,student,BA English,year 3,no,active,2024-07-25
+stu-2172,student,BA English,year 3,no,active,2024-07-06
+stu-2173,student,BA English,year 1,no,active,2026-07-07
+stu-2174,student,BA English,year 1,no,active,2026-07-16
+stu-2175,student,BSc Computer Science,year 2,no,active,2025-07-20
+stu-2176,student,BBA,year 2,no,active,2025-07-02
+stu-2177,student,BSc Biotechnology,year 2,no,active,2025-07-01
+stu-2178,student,BA English,year 3,no,active,2024-07-02
+stu-2179,student,BA English,year 2,no,active,2025-07-23
+stu-2180,student,BBA,year 3,no,active,2024-07-27
+stu-2181,student,BCom,year 3,no,active,2024-07-16
+stu-2182,student,BSc Biotechnology,year 2,no,active,2025-07-17
+stu-2183,student,BCom,year 2,no,active,2025-07-08
+stu-2184,student,BSc Biotechnology,year 3,no,active,2024-07-25
+stu-2185,student,BSc Biotechnology,year 3,no,active,2024-07-01
+stu-2186,student,BSc Biotechnology,year 2,no,active,2025-07-18
+stu-2187,student,BA English,year 1,no,active,2026-07-22
+stu-2188,student,BBA,year 3,no,active,2024-07-08
+stu-2189,student,BSc Biotechnology,year 1,no,active,2026-07-01
+stu-2190,student,BA English,year 1,no,active,2026-07-01
+stu-2191,student,BA English,year 2,no,active,2025-07-12
+stu-2192,student,BCom,year 3,no,active,2024-07-19
+stu-2193,student,BBA,year 2,no,active,2025-07-07
+stu-2194,student,BSc Biotechnology,year 3,no,active,2024-07-11
+stu-2195,student,BCom,year 3,no,active,2024-07-15
+stu-2196,student,BCom,year 2,no,active,2025-07-22
+stu-2197,student,BA English,year 2,no,active,2025-07-11
+stu-2198,student,BSc Biotechnology,year 1,no,active,2026-07-27
+stu-2199,student,BSc Biotechnology,year 3,no,active,2024-07-27
+stu-2200,student,BCom,year 3,no,active,2024-07-14
+stu-2201,student,BBA,year 3,no,active,2024-07-19
+stu-2202,student,BCom,year 2,no,active,2025-07-23
+stu-2203,student,BBA,year 1,no,active,2026-07-23
+stu-2204,student,BA English,year 2,no,active,2025-07-01
+stu-2205,student,BSc Computer Science,year 1,no,active,2026-07-12
+stu-2206,student,BCom,year 1,no,active,2026-07-14
+stu-2207,student,BSc Biotechnology,year 2,no,active,2025-07-06
+stu-2208,student,BBA,year 2,no,active,2025-07-01
+stu-2209,student,BSc Biotechnology,year 3,no,active,2024-07-13
+stu-2210,student,BSc Biotechnology,year 1,no,active,2026-07-25
+stu-2211,student,BSc Biotechnology,year 2,no,active,2025-07-03
+stu-2212,student,BSc Computer Science,year 1,no,active,2026-07-28
+stu-2213,student,BA English,year 2,no,active,2025-07-26
+stu-2214,student,BBA,year 1,no,active,2026-07-07
+stu-2215,student,BCom,year 2,no,active,2025-07-02
+stu-2216,student,BBA,year 3,no,active,2024-07-16
+stu-2217,student,BCom,year 1,no,active,2026-07-25
+stu-2218,student,BA English,year 3,no,active,2024-07-06
+stu-2219,student,BA English,year 2,no,active,2025-07-27
+stu-2220,student,BCom,year 2,no,active,2025-07-26
+stu-2221,student,BA English,year 2,no,active,2025-07-12
+stu-2222,student,BBA,year 2,no,active,2025-07-10
+stu-2223,student,BA English,year 1,no,active,2026-07-24
+stu-2224,student,BCom,year 3,no,active,2024-07-26
+stu-2225,student,BA English,year 1,no,active,2026-07-23
+stu-2226,student,BSc Biotechnology,year 1,no,active,2026-07-18
+stu-2227,student,BA English,year 2,no,active,2025-07-14
+stu-2228,student,BA English,year 2,no,active,2025-07-15
+stu-2229,student,BBA,year 1,no,active,2026-07-25
+stu-2230,student,BSc Biotechnology,year 2,no,active,2025-07-26
+stu-2231,student,BA English,year 1,no,active,2026-07-14
+stu-2232,student,BCom,year 3,no,active,2024-07-17
+stu-2233,student,BSc Biotechnology,year 2,no,active,2025-07-16
+stu-2234,student,BCom,year 3,no,active,2024-07-24
+stu-2235,student,BBA,year 1,no,active,2026-07-22
+stu-2236,student,BCom,year 3,no,active,2024-07-08
+stu-2237,student,BCom,year 3,no,active,2024-07-24
+stu-2238,student,BA English,year 3,no,active,2024-07-28
+stu-2239,student,BBA,year 2,no,active,2025-07-20
+stu-2240,student,BSc Biotechnology,year 3,no,active,2024-07-15
+stu-2241,student,BA English,year 1,no,active,2026-07-09
+stu-2242,student,BSc Biotechnology,year 2,no,active,2025-07-25
+stu-2243,student,BSc Computer Science,year 1,no,active,2026-07-22
+stu-2244,student,BCom,year 1,no,active,2026-07-25
+stu-2245,student,BSc Biotechnology,year 2,no,active,2025-07-12
+stu-2246,student,BSc Biotechnology,year 3,no,active,2024-07-06
+stu-2247,student,BA English,year 1,no,active,2026-07-22
+stu-2248,student,BA English,year 1,no,active,2026-07-13
+stu-2249,student,BA English,year 1,no,active,2026-07-21
+stu-2250,student,BSc Computer Science,year 2,no,active,2025-07-16
+stu-2251,student,BBA,year 2,no,active,2025-07-13
+stu-2252,student,BBA,year 2,no,active,2025-07-27
+stu-2253,student,BBA,year 1,no,active,2026-07-07
+stu-2254,student,BCom,year 1,no,active,2026-07-14
+stu-2255,student,BSc Biotechnology,year 3,no,active,2024-07-04
+stu-2256,student,BSc Biotechnology,year 1,no,active,2026-07-02
+stu-2257,student,BBA,year 2,no,active,2025-07-07
+stu-2258,student,BBA,year 2,no,active,2025-07-03
+stu-2259,student,BA English,year 3,no,active,2024-07-04
+stu-2260,student,BA English,year 1,no,active,2026-07-11
+stu-2261,student,BA English,year 3,no,active,2024-07-26
+stu-2262,student,BSc Computer Science,year 1,no,active,2026-07-09
+stu-2263,student,BSc Biotechnology,year 1,no,active,2026-07-18
+stu-2264,student,BSc Computer Science,year 2,no,active,2025-07-14
+stu-2265,student,BA English,year 1,no,active,2026-07-25
+stu-2266,student,BSc Computer Science,year 1,no,active,2026-07-03
+stu-2267,student,BCom,year 2,no,active,2025-07-09
+stu-2268,student,BSc Computer Science,year 3,no,active,2024-07-07
+stu-2269,student,BSc Computer Science,year 1,no,active,2026-07-06
+stu-2270,student,BCom,year 1,no,active,2026-07-20
+stu-2271,student,BA English,year 3,no,active,2024-07-24
+stu-2272,student,BCom,year 3,no,active,2024-07-03
+stu-2273,student,BA English,year 3,no,active,2024-07-13
+stu-2274,student,BSc Computer Science,year 1,no,active,2026-07-13
+stu-2275,student,BCom,year 2,no,active,2025-07-03
+stu-2276,student,BSc Biotechnology,year 2,no,active,2025-07-14
+stu-2277,student,BA English,year 1,no,active,2026-07-04
+stu-2278,student,BSc Computer Science,year 3,no,active,2024-07-10
+stu-2279,student,BA English,year 3,no,active,2024-07-09
+stu-2280,student,BSc Computer Science,year 3,no,active,2024-07-16
+stu-2281,student,BCom,year 1,no,active,2026-07-09
+stu-2282,student,BSc Computer Science,year 2,no,active,2025-07-20
+stu-2283,student,BA English,year 1,no,active,2026-07-17
+stu-2284,student,BSc Computer Science,year 1,no,active,2026-07-17
+stu-2285,student,BA English,year 1,no,active,2026-07-21
+stu-2286,student,BSc Computer Science,year 3,no,active,2024-07-26
+stu-2287,student,BA English,year 3,no,active,2024-07-16
+stu-2288,student,BBA,year 3,no,active,2024-07-27
+stu-2289,student,BSc Computer Science,year 2,no,active,2025-07-21
+stu-2290,student,BSc Biotechnology,year 2,no,active,2025-07-05
+stu-2291,student,BSc Computer Science,year 1,no,active,2026-07-27
+stu-2292,student,BA English,year 3,no,active,2024-07-04
+stu-2293,student,BCom,year 1,no,active,2026-07-25
+stu-2294,student,BCom,year 3,no,active,2024-07-07
+stu-2295,student,BA English,year 1,no,active,2026-07-26
+stu-2296,student,BSc Computer Science,year 3,no,active,2024-07-08
+stu-2297,student,BBA,year 3,no,active,2024-07-15
+stu-2298,student,BCom,year 2,no,active,2025-07-13
+stu-2299,student,BBA,year 1,no,active,2026-07-13
+stu-2300,student,BA English,year 3,no,active,2024-07-04
+stu-2301,student,BCom,year 2,no,active,2025-07-05
+stu-2302,student,BSc Biotechnology,year 3,no,active,2024-07-19
+stu-2303,student,BBA,year 2,no,active,2025-07-14
+stu-2304,student,BBA,year 1,no,active,2026-07-28
+stu-2305,student,BSc Biotechnology,year 1,no,active,2026-07-04
+stu-2306,student,BSc Biotechnology,year 1,no,active,2026-07-02
+stu-2307,student,BSc Biotechnology,year 3,no,active,2024-07-10
+stu-2308,student,BA English,year 1,no,active,2026-07-01
+stu-2309,student,BSc Biotechnology,year 1,no,active,2026-07-01
+stu-2310,student,BCom,year 2,no,active,2025-07-11
+stu-2311,student,BCom,year 1,no,active,2026-07-20
+stu-2312,student,BSc Biotechnology,year 1,no,active,2026-07-02
+stu-2313,student,BBA,year 1,no,active,2026-07-12
+stu-2314,student,BSc Biotechnology,year 1,no,active,2026-07-14
+stu-2315,student,BSc Biotechnology,year 2,no,active,2025-07-22
+stu-2316,student,BBA,year 1,no,active,2026-07-11
+stu-2317,student,BSc Computer Science,year 2,no,active,2025-07-01
+stu-2318,student,BSc Computer Science,year 1,no,active,2026-07-10
+stu-2319,student,BCom,year 3,no,active,2024-07-13
+stu-2320,student,BA English,year 1,no,active,2026-07-06
+stu-2321,student,BCom,year 3,no,active,2024-07-15
+stu-2322,student,BSc Biotechnology,year 1,no,active,2026-07-25
+stu-2323,student,BBA,year 3,no,active,2024-07-14
+stu-2324,student,BSc Computer Science,year 3,no,active,2024-07-04
+stu-2325,student,BBA,year 2,no,active,2025-07-01
+stu-2326,student,BBA,year 3,no,active,2024-07-24
+stu-2327,student,BCom,year 1,no,active,2026-07-24
+stu-2328,student,BA English,year 1,no,active,2026-07-01
+stu-2329,student,BSc Biotechnology,year 2,no,active,2025-07-11
+stu-2330,student,BCom,year 3,no,active,2024-07-22
+stu-2331,student,BBA,year 1,no,active,2026-07-16
+stu-2332,student,BCom,year 1,no,active,2026-07-25
+stu-2333,student,BBA,year 2,no,active,2025-07-18
+stu-2334,student,BA English,year 1,no,active,2026-07-28
+stu-2335,student,BBA,year 1,no,active,2026-07-10
+stu-2336,student,BSc Biotechnology,year 3,no,active,2024-07-05
+stu-2337,student,BSc Computer Science,year 3,no,active,2024-07-11
+stu-2338,student,BSc Computer Science,year 3,no,active,2024-07-05
+stu-2339,student,BA English,year 3,no,active,2024-07-22
+stu-2340,student,BCom,year 1,no,active,2026-07-22
+stu-2341,student,BSc Computer Science,year 3,no,active,2024-07-07
+stu-2342,student,BA English,year 2,no,active,2025-07-19
+stu-2343,student,BSc Biotechnology,year 2,no,active,2025-07-09
+stu-2344,student,BA English,year 2,no,active,2025-07-04
+stu-2345,student,BSc Biotechnology,year 2,no,active,2025-07-16
+stu-2346,student,BA English,year 1,no,active,2026-07-22
+stu-2347,student,BSc Computer Science,year 2,no,active,2025-07-03
+stu-2348,student,BSc Computer Science,year 1,no,active,2026-07-20
+stu-2349,student,BSc Biotechnology,year 2,no,active,2025-07-18
+stu-2350,student,BSc Computer Science,year 3,no,active,2024-07-14
+stu-2351,student,BSc Biotechnology,year 1,no,active,2026-07-15
+stu-2352,student,BSc Biotechnology,year 1,no,active,2026-07-05
+stu-2353,student,BA English,year 3,no,active,2024-07-08
+stu-2354,student,BCom,year 1,no,active,2026-07-01
+stu-2355,student,BCom,year 2,no,active,2025-07-08
+stu-2356,student,BBA,year 1,no,active,2026-07-02
+stu-2357,student,BSc Biotechnology,year 2,no,active,2025-07-03
+stu-2358,student,BA English,year 2,no,active,2025-07-04
+stu-2359,student,BBA,year 2,no,active,2025-07-26
+stu-2360,student,BA English,year 1,no,active,2026-07-19
+stu-2361,student,BSc Computer Science,year 1,no,active,2026-07-19
+stu-2362,student,BSc Computer Science,year 2,no,active,2025-07-07
+stu-2363,student,BCom,year 3,no,active,2024-07-17
+stu-2364,student,BA English,year 3,no,active,2024-07-06
+stu-2365,student,BSc Computer Science,year 1,no,active,2026-07-15
+stu-2366,student,BA English,year 2,no,active,2025-07-22
+stu-2367,student,BSc Biotechnology,year 1,no,active,2026-07-13
+stu-2368,student,BSc Computer Science,year 2,no,active,2025-07-22
+stu-2369,student,BSc Computer Science,year 1,no,active,2026-07-01
+stu-2370,student,BBA,year 1,no,active,2026-07-05
+stu-2371,student,BA English,year 3,no,active,2024-07-04
+stu-2372,student,BA English,year 3,no,active,2024-07-02
+stu-2373,student,BA English,year 1,no,active,2026-07-14
+stu-2374,student,BA English,year 2,no,active,2025-07-14
+stu-2375,student,BCom,year 2,no,active,2025-07-04
+stu-2376,student,BSc Computer Science,year 2,no,active,2025-07-14
+stu-2377,student,BCom,year 2,no,active,2025-07-17
+stu-2378,student,BSc Computer Science,year 2,no,active,2025-07-21
+stu-2379,student,BSc Computer Science,year 2,no,active,2025-07-12
+stu-2380,student,BCom,year 3,no,active,2024-07-25
+stu-2381,student,BCom,year 1,no,active,2026-07-07
+stu-2382,student,BCom,year 1,no,active,2026-07-06
+stu-2383,student,BSc Biotechnology,year 2,no,active,2025-07-17
+stu-2384,student,BBA,year 3,no,active,2024-07-18
+stu-2385,student,BCom,year 3,no,active,2024-07-21
+stu-2386,student,BA English,year 1,no,active,2026-07-19
+stu-2387,student,BCom,year 2,no,active,2025-07-24
+stu-2388,student,BSc Computer Science,year 3,no,active,2024-07-17
+stu-2389,student,BSc Computer Science,year 1,no,active,2026-07-28
+stu-2390,student,BBA,year 3,no,active,2024-07-17
+stu-2391,student,BSc Biotechnology,year 2,no,active,2025-07-12
+stu-2392,student,BBA,year 3,no,active,2024-07-24
+stu-2393,student,BBA,year 2,no,active,2025-07-22
+stu-2394,student,BCom,year 3,no,active,2024-07-14
+stu-2395,student,BSc Computer Science,year 2,no,active,2025-07-24
+stu-2396,student,BCom,year 3,no,active,2024-07-24
+stu-2397,student,BBA,year 1,no,active,2026-07-24
+stu-2398,student,BCom,year 1,no,active,2026-07-27
+stu-2399,student,BSc Computer Science,year 1,no,active,2026-07-03
+stu-2400,student,BA English,year 3,no,active,2024-07-25
+stu-2401,student,BSc Biotechnology,year 2,no,active,2025-07-04
+stu-2402,student,BSc Biotechnology,year 1,no,active,2026-07-27
+stu-2403,student,BA English,year 3,no,active,2024-07-15
+stu-2404,student,BSc Computer Science,year 2,no,active,2025-07-21
+stu-2405,student,BSc Computer Science,year 3,no,active,2024-07-01
+stu-2406,student,BA English,year 1,no,active,2026-07-15
+stu-2407,student,BBA,year 1,no,active,2026-07-22
+stu-2408,student,BA English,year 3,no,active,2024-07-03
+stu-2409,student,BCom,year 1,no,active,2026-07-09
+stu-2410,student,BA English,year 1,no,active,2026-07-20
+stu-2411,student,BSc Biotechnology,year 2,no,active,2025-07-05
+stu-2412,student,BA English,year 1,no,active,2026-07-02
+stu-2413,student,BA English,year 3,no,active,2024-07-12
+stu-2414,student,BCom,year 2,no,active,2025-07-02
+stu-2415,student,BCom,year 3,no,active,2024-07-12
+stu-2416,student,BA English,year 3,no,active,2024-07-16
+stu-2417,student,BA English,year 1,no,active,2026-07-25
+stu-2418,student,BCom,year 2,no,active,2025-07-16
+stu-2419,student,BA English,year 3,no,active,2024-07-08
+stu-2420,student,BCom,year 2,no,active,2025-07-10
+stu-2421,student,BCom,year 1,no,active,2026-07-01
+stu-2422,student,BCom,year 3,no,active,2024-07-03
+stu-2423,student,BCom,year 2,no,active,2025-07-18
+stu-2424,student,BBA,year 3,no,active,2024-07-21
+stu-2425,student,BCom,year 2,no,active,2025-07-01
+stu-2426,student,BSc Biotechnology,year 2,no,active,2025-07-18
+stu-2427,student,BCom,year 3,no,active,2024-07-01
+stu-2428,student,BCom,year 3,no,active,2024-07-17
+stu-2429,student,BSc Computer Science,year 1,no,active,2026-07-23
+stu-2430,student,BCom,year 1,no,active,2026-07-01
+stu-2431,student,BCom,year 2,no,active,2025-07-24
+stu-2432,student,BA English,year 3,no,active,2024-07-13
+stu-2433,student,BSc Computer Science,year 1,no,active,2026-07-16
+stu-2434,student,BA English,year 2,no,active,2025-07-16
+stu-2435,student,BA English,year 3,no,active,2024-07-22
+stu-2436,student,BA English,year 3,no,active,2024-07-05
+stu-2437,student,BBA,year 2,no,active,2025-07-22
+stu-2438,student,BBA,year 3,no,active,2024-07-09
+stu-2439,student,BA English,year 1,no,active,2026-07-24
+stu-2440,student,BCom,year 2,no,active,2025-07-20
+stu-2441,student,BSc Biotechnology,year 3,no,active,2024-07-19
+stu-2442,student,BSc Computer Science,year 1,no,active,2026-07-22
+stu-2443,student,BCom,year 3,no,active,2024-07-02
+stu-2444,student,BA English,year 1,no,active,2026-07-08
+stu-2445,student,BA English,year 1,no,active,2026-07-07
+stu-2446,student,BCom,year 3,no,active,2024-07-05
+stu-2447,student,BA English,year 3,no,active,2024-07-18
+stu-2448,student,BBA,year 3,no,active,2024-07-09
+stu-2449,student,BA English,year 3,no,active,2024-07-12
+stu-2450,student,BSc Computer Science,year 3,no,active,2024-07-18
+stu-2451,student,BA English,year 2,no,active,2025-07-04
+stu-2452,student,BSc Biotechnology,year 3,no,active,2024-07-13
+stu-2453,student,BSc Biotechnology,year 1,no,active,2026-07-01
+stu-2454,student,BCom,year 2,no,active,2025-07-13
+stu-2455,student,BA English,year 3,no,active,2024-07-28
+stu-2456,student,BSc Computer Science,year 1,no,active,2026-07-11
+stu-2457,student,BBA,year 1,no,active,2026-07-17
+stu-2458,student,BCom,year 3,no,active,2024-07-10
+stu-2459,student,BA English,year 1,no,active,2026-07-07
+stu-2460,student,BCom,year 3,no,active,2024-07-01
+stu-2461,student,BA English,year 2,no,active,2025-07-23
+stu-2462,student,BA English,year 1,no,active,2026-07-13
+stu-2463,student,BSc Biotechnology,year 3,no,active,2024-07-09
+stu-2464,student,BSc Computer Science,year 1,no,active,2026-07-15
+stu-2465,student,BSc Computer Science,year 2,no,active,2025-07-20
+stu-2466,student,BA English,year 3,no,active,2024-07-19
+stu-2467,student,BCom,year 1,no,active,2026-07-26
+stu-2468,student,BA English,year 3,no,active,2024-07-15
+stu-2469,student,BCom,year 3,no,active,2024-07-10
+stu-2470,student,BCom,year 2,no,active,2025-07-20
+stu-2471,student,BCom,year 2,no,active,2025-07-05
+stu-2472,student,BCom,year 1,no,active,2026-07-09
+stu-2473,student,BA English,year 3,no,active,2024-07-01
+stu-2474,student,BCom,year 1,no,active,2026-07-26
+stu-2475,student,BSc Biotechnology,year 3,no,active,2024-07-03
+stu-2476,student,BA English,year 3,no,active,2024-07-19
+stu-2477,student,BA English,year 3,no,active,2024-07-11
+stu-2478,student,BSc Computer Science,year 3,no,active,2024-07-20
+stu-2479,student,BCom,year 3,no,active,2024-07-24
+stu-2480,student,BBA,year 2,no,active,2025-07-23
+fac-201,faculty,Mathematics,,no,active,2022-06-08
+fac-202,faculty,Commerce,,no,active,2023-06-18
+fac-203,faculty,Computer Science,,no,active,2015-06-19
+fac-204,faculty,Biotechnology,,no,active,2021-06-24
+fac-205,faculty,Commerce,,no,active,2017-06-19
+fac-206,faculty,English,,no,active,2018-06-03
+fac-207,faculty,Mathematics,,no,active,2021-06-10
+fac-208,faculty,English,,no,active,2015-06-12
+fac-209,faculty,Biotechnology,,no,active,2016-06-02
+fac-210,faculty,Biotechnology,,no,active,2024-06-05
+fac-211,faculty,Commerce,,no,active,2023-06-14
+fac-212,faculty,Mathematics,,yes,active,2017-06-22
+fac-213,faculty,Mathematics,,no,active,2019-06-05
+fac-214,faculty,Mathematics,,no,active,2022-06-03
+fac-215,faculty,Computer Science,,no,active,2020-06-07
+fac-216,faculty,Commerce,,no,active,2019-06-26
+fac-217,faculty,Management,,no,active,2015-06-27
+fac-218,faculty,Commerce,,no,active,2021-06-04
+fac-219,faculty,Biotechnology,,no,active,2019-06-14
+fac-220,faculty,Commerce,,no,active,2015-06-09
+fac-221,faculty,Biotechnology,,no,active,2016-06-17
+fac-222,faculty,English,,no,active,2021-06-06
+fac-223,faculty,Management,,no,active,2016-06-21
+fac-224,faculty,Management,,no,active,2016-06-11
+fac-225,faculty,Mathematics,,yes,active,2024-06-15
+fac-226,faculty,Computer Science,,no,active,2024-06-11
+fac-227,faculty,English,,no,active,2021-06-20
+fac-228,faculty,Management,,yes,active,2020-06-25
+fac-229,faculty,Computer Science,,yes,active,2015-06-07
+fac-230,faculty,Commerce,,no,active,2015-06-17
+fac-231,faculty,Mathematics,,no,active,2017-06-19
+fac-232,faculty,Management,,no,active,2015-06-01
+fac-233,faculty,Biotechnology,,no,active,2018-06-24
+fac-234,faculty,Commerce,,no,active,2020-06-07
+fac-235,faculty,Biotechnology,,no,active,2023-06-18
+fac-236,faculty,Computer Science,,no,active,2021-06-16
+fac-237,faculty,Mathematics,,no,active,2019-06-14
+fac-238,faculty,English,,no,active,2015-06-04
+fac-239,faculty,Computer Science,,no,active,2023-06-23
+fac-240,faculty,English,,no,active,2018-06-26
+adm-01,admin,IT office,,yes,active,2020-01-27
+adm-02,admin,IT office,,yes,active,2021-01-09
+adm-03,admin,IT office,,yes,active,2018-01-15
+svc-lms,service,IT office,,n/a,active,2023-04-03
+svc-backup,service,IT office,,n/a,active,2023-04-03

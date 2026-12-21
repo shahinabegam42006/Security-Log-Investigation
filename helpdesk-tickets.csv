@@ -1,0 +1,5 @@
+ticket_id,opened_ist,account,summary,status,notes
+HD-3301,2026-11-17 00:10,fac-214,"Received several ""account locked"" emails around midnight. I was not trying to log in.",open,
+HD-3307,2026-11-17 09:05,stu-1188,My registered phone number was changed to one I do not know. I did not change it.,open,Student reset their password at 09:12
+HD-3312,2026-11-17 10:15,,Several students say the exam login page was slow just before 10:00.,closed,Exam started on time
+HD-3320,2026-11-18 10:40,fac-227,"Got an ""export complete"" email for an all-student contact report at 3:26 am on 17 Nov. I did not run any report.",in progress,IT reset the password on 18 Nov at 11:05 IST

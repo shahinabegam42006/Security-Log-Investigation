@@ -1,0 +1,4 @@
+change_id,start_ist,end_ist,summary,owner,systems
+CHG-1142,2026-11-16 10:30,2026-11-16 12:00,Monthly student contact export for the exam cell (approved),adm-02,web portal reports
+CHG-1150,2026-11-17 18:00,2026-11-17 18:30,Quarterly password rotation for the svc-lms service account,adm-01,LMS sync
+CHG-1151,2026-11-18 01:00,2026-11-18 02:00,Operating system patching and portal restart (short outage expected),adm-03,all portal services

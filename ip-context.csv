@@ -1,0 +1,13 @@
+network,label,type,location,notes
+192.0.2.5/32,Vidyanta LMS and backup server,server,campus,Runs svc-lms (every 20 minutes) and svc-backup (02:00 IST)
+192.0.2.10/32,Campus Wi-Fi gateway 1,campus-nat,campus,Hundreds of students share each gateway address
+192.0.2.11/32,Campus Wi-Fi gateway 2,campus-nat,campus,Hundreds of students share each gateway address
+192.0.2.12/32,Campus Wi-Fi gateway 3,campus-nat,campus,Hundreds of students share each gateway address
+192.0.2.20/32,IT office,campus,campus,Admin workstations
+192.0.2.30/32,College reverse proxy,proxy,campus,Adds itself to X-Forwarded-For; the client is the first address
+192.0.2.128/25,Home broadband (fictional ISP),residential,India,The ISP shares addresses between homes (carrier-grade NAT)
+198.51.100.0/25,Mobile carrier (fictional),mobile,India,Carrier-grade NAT: many phones share one address
+198.51.100.128/25,Cloud hosting provider (fictional),hosting,outside India,Rented servers; people rarely browse from here
+203.0.113.0/25,Commercial VPN exit nodes (fictional),vpn,various,Shared by many VPN customers
+203.0.113.128/25,Residential broadband (fictional),residential,outside India,
+2001:db8:4f00::/40,Mobile carrier IPv6 (fictional),mobile,India,Each phone usually gets its own address
